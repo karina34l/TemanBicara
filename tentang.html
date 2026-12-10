@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e5a4c">
+  <meta name="color-scheme" content="light">
+  <title>Tentang Kami – TemanBicara</title>
+  <meta name="description" content="Kenali cerita, visi, misi, nilai, dan tim di balik TemanBicara—ruang aman demo edukatif untuk bercerita dan mengenal diri.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232e5a4c'/%3E%3Cpath d='M9 14.5C9 11.46 12.13 9 16 9s7 2.46 7 5.5S19.87 20 16 20c-.86 0-1.69-.12-2.45-.35L9.5 22l.95-3.22C9.54 17.64 9 16.14 9 14.5Z' fill='none' stroke='%23f7f5f0' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- style.css = gaya bersama (navbar, tombol, footer) dari halaman Beranda -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>TemanBicara</strong>
+          <small>Bersama Mengatasi Masalah</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="refleksi.html">Refleksi</a>
+        <a href="edukasi.html">Edukasi</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="konsultasi.html">Konsultasi</a>
+        <a href="tentang.html" class="active" aria-current="page">Tentang Kami</a>
+        <a href="login.html" class="btn btn-primary nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container info-page">
+
+      <!-- ===== PAGE HEAD ===== -->
+      <section class="page-head page-head-split">
+        <div class="page-head-copy">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Beranda</a> <span>/</span> <strong>Tentang Kami</strong>
+          </nav>
+          <h1>Tentang TemanBicara</h1>
+          <p class="page-lead">Ruang kecil yang dibuat dengan niat besar: membantu kamu berani bercerita, lebih mengenal diri, dan merasa tidak pernah berjalan sendirian.</p>
+        </div>
+        <div class="page-head-art" aria-hidden="true">
+          <svg class="about-editorial-svg" viewBox="0 0 260 176" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <style>
+                .about-editorial-svg .ab-plant-1 {
+                  transform-origin: 68px 124px;
+                  animation: abSway 5.8s ease-in-out infinite;
+                }
+                .about-editorial-svg .ab-plant-2 {
+                  transform-origin: 130px 118px;
+                  animation: abSway 6.4s ease-in-out infinite 1.2s;
+                }
+                .about-editorial-svg .ab-plant-3 {
+                  transform-origin: 192px 124px;
+                  animation: abSway 5.4s ease-in-out infinite 2.2s;
+                }
+                @keyframes abSway {
+                  0%, 100% { transform: rotate(0deg); }
+                  50%      { transform: rotate(3.2deg); }
+                }
+                .about-editorial-svg .ab-heart {
+                  transform-origin: 130px 46px;
+                  animation: abHeart 4.2s ease-in-out infinite;
+                }
+                @keyframes abHeart {
+                  0%, 100% { transform: translateY(0px) scale(1); opacity: 0.78; }
+                  50%      { transform: translateY(-6px) scale(1.1); opacity: 1; }
+                }
+                @media (prefers-reduced-motion: reduce) {
+                  .about-editorial-svg * { animation: none !important; }
+                }
+              </style>
+            </defs>
+            <rect x="2" y="2" width="256" height="172" rx="16" fill="#EAECE8" stroke="#D9DED9" stroke-width="1" />
+            <path d="M 64 148 L 64 82 A 66 56 0 0 1 196 82 L 196 148 Z" fill="#F5F6F2" />
+            <line x1="130" y1="26" x2="130" y2="148" stroke="#E1E5DF" stroke-width="1.3" />
+            <line x1="28" y1="148" x2="232" y2="148" stroke="#CBD2CC" stroke-width="1.6" stroke-linecap="round" />
+
+            <!-- Hati hangat di atas -->
+            <g class="ab-heart">
+              <path d="M 130 53 C 130 53, 120 46.8, 120 41.8 C 120 39, 122.2 37.2, 124.8 37.2 C 126.8 37.2, 128.6 38.4, 130 40 C 131.4 38.4, 133.2 37.2, 135.2 37.2 C 137.8 37.2, 140 39, 140 41.8 C 140 46.8, 130 53, 130 53 Z" fill="#D97E73" />
+            </g>
+
+            <!-- Pot 1 (Kiri) -->
+            <g class="ab-plant-1">
+              <path d="M 68 124 C 58 110, 52 98, 57 88 C 65 95, 68 108, 68 124 Z" fill="#7D9B8B" stroke="#34434E" stroke-width="1.1" />
+              <path d="M 68 124 C 71 106, 78 96, 84 93 C 83 106, 76 116, 68 124 Z" fill="#9BB5A6" stroke="#34434E" stroke-width="1.1" />
+            </g>
+            <path d="M 55 124 L 81 124 L 77 148 L 59 148 Z" fill="#C99A7E" stroke="#34434E" stroke-width="1.2" />
+
+            <!-- Pot 2 (Tengah - lebih tinggi) -->
+            <g class="ab-plant-2">
+              <path d="M 130 118 C 118 100, 110 86, 116 72 C 125 82, 130 98, 130 118 Z" fill="#2E5A4C" stroke="#34434E" stroke-width="1.1" />
+              <path d="M 130 118 C 130 94, 134 76, 143 68 C 146 84, 140 104, 130 118 Z" fill="#6F8F84" stroke="#34434E" stroke-width="1.1" />
+              <path d="M 130 118 C 138 104, 148 96, 154 90 C 146 98, 138 110, 130 118 Z" fill="#9BB5A6" stroke="#34434E" stroke-width="1.1" />
+            </g>
+            <path d="M 114 118 L 146 118 L 141 148 L 119 148 Z" fill="#DFD5C5" stroke="#34434E" stroke-width="1.2" />
+            <rect x="111" y="114" width="38" height="6" rx="2.5" fill="#DFD5C5" stroke="#34434E" stroke-width="1.2" />
+
+            <!-- Pot 3 (Kanan) -->
+            <g class="ab-plant-3">
+              <path d="M 192 124 C 183 110, 178 100, 182 90 C 189 96, 192 108, 192 124 Z" fill="#9EC0D9" stroke="#34434E" stroke-width="1.1" />
+              <path d="M 192 124 C 196 108, 204 98, 210 95 C 208 108, 200 118, 192 124 Z" fill="#7D9B8B" stroke="#34434E" stroke-width="1.1" />
+            </g>
+            <path d="M 179 124 L 205 124 L 201 148 L 183 148 Z" fill="#9EC0D9" stroke="#34434E" stroke-width="1.2" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- ===== CERITA & VISI ===== -->
+      <section class="page-section" aria-labelledby="judul-cerita">
+        <div class="about-split">
+          <div class="story-box">
+            <h2 class="section-title" id="judul-cerita">Cerita Kami</h2>
+            <p>TemanBicara lahir dari keyakinan sederhana: setiap orang punya hal yang ingin dibagikan, tapi tidak selalu tahu harus mulai dari mana. Kadang yang dibutuhkan bukan jawaban instan, melainkan ruang aman untuk didengar.</p>
+            <p>Di sini kami mengumpulkan materi edukasi, pertanyaan refleksi, dan informasi layanan BK dalam satu tempat yang ramah untuk dijelajahi. Bukan menggantikan guru BK atau tenaga profesional, melainkan menjadi teman yang mengingatkan: ceritamu berarti.</p>
+            <p><strong>Catatan:</strong> Ini adalah project demo/edukasi, bukan pengganti layanan profesional. Untuk bantuan nyata, tetap temui Guru BK atau layanan kesehatan ya.</p>
+          </div>
+          <div class="vision-box">
+            <h2>Visi Kami</h2>
+            <p>Menjadi ruang aman digital yang hangat, inklusif, dan mudah diakses bagi setiap siswa untuk mengenal diri serta berani mencari bantuan.</p>
+            <ul class="vision-points">
+              <li>Setiap cerita layak didengar.</li>
+              <li>Meminta bantuan adalah tanda kuat, bukan lemah.</li>
+              <li>Langkah kecil yang konsisten tetap berarti.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== MISI ===== -->
+      <section class="page-section" aria-labelledby="judul-misi">
+        <h2 class="section-title" id="judul-misi">Misi Kami</h2>
+        <p class="section-sub">Empat langkah kecil yang kami pegang setiap hari.</p>
+        <ol class="mission-list">
+          <li><span class="mission-num">01.</span> <span>Menyediakan informasi kesehatan mental dan bimbingan yang mudah dipahami siswa.</span></li>
+          <li><span class="mission-num">02.</span> <span>Mendorong keberanian bercerita tanpa takut dihakimi atau diberi label.</span></li>
+          <li><span class="mission-num">03.</span> <span>Memperkenalkan layanan BK sekolah dan cara mengaksesnya dengan jelas.</span></li>
+          <li><span class="mission-num">04.</span> <span>Menjadi jembatan menuju bantuan yang tepat, termasuk rujukan ke layanan profesional.</span></li>
+        </ol>
+      </section>
+
+      <!-- ===== NILAI ===== -->
+      <section class="page-section" aria-labelledby="judul-nilai">
+        <h2 class="section-title" id="judul-nilai">Nilai-Nilai Kami</h2>
+        <p class="section-sub">Yang membuat TemanBicara terasa seperti rumah, bukan sekadar halaman website.</p>
+        <div class="value-grid">
+          <article class="value-card">
+            <span class="value-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+            <h3>Empati</h3>
+            <p>Kami mendengar dulu sebelum memberi saran. Setiap perasaan valid, tidak ada yang terlalu kecil untuk dibicarakan.</p>
+          </article>
+          <article class="value-card">
+            <span class="value-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+            <h3>Kerahasiaan</h3>
+            <p>Cerita dijaga dengan aman. Kamu berhak menentukan apa yang ingin dibagikan dan kapan ingin berhenti.</p>
+          </article>
+          <article class="value-card">
+            <span class="value-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg></span>
+            <h3>Pertumbuhan</h3>
+            <p>Tidak perlu langsung baik hari ini. Yang penting ada langkah kecil yang terus berlanjut, pelan-pelan.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== STATISTIK ===== -->
+      <section class="page-section" aria-labelledby="judul-stat">
+        <h2 class="section-title" id="judul-stat">TemanBicara dalam Angka</h2>
+        <p class="section-sub">Ringkasan kecil dari isi ruang aman ini.</p>
+        <div class="stat-grid">
+          <div class="stat-item"><strong class="stat-number">16</strong><span>materi edukasi</span></div>
+          <div class="stat-item"><strong class="stat-number">8</strong><span>pertanyaan refleksi</span></div>
+          <div class="stat-item"><strong class="stat-number">6</strong><span>layanan BK</span></div>
+          <div class="stat-item"><strong class="stat-number">1</strong><span>ruang aman untukmu</span></div>
+        </div>
+      </section>
+
+      <!-- ===== TIM ===== -->
+      <section class="page-section" aria-labelledby="judul-tim">
+        <h2 class="section-title" id="judul-tim">Tim Konselor Kami</h2>
+        <p class="section-sub">Wajah-wajah (ilustratif) yang mewakili semangat pendampingan di TemanBicara.</p>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-avatar team-avatar-svg" aria-hidden="true">
+              <svg class="av-svg" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+                <style>
+                  .av-svg .av-eye { transform-box: fill-box; transform-origin: center; animation: avBlink 5.4s infinite; }
+                  @keyframes avBlink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+                  @media (prefers-reduced-motion: reduce) { .av-svg .av-eye { animation: none !important; } }
+                </style>
+                <rect width="96" height="96" fill="#E7F0EC" />
+                <path d="M 18 96 C 20 74, 34 66, 48 66 C 62 66, 76 74, 78 96 Z" fill="#6F8F84" stroke="#34434E" stroke-width="1.4" />
+                <path class="av-hijab" d="M 26 46 C 26 13, 70 13, 70 46 C 70 61, 66 71, 69 82 C 58 76, 38 76, 27 82 C 30 71, 26 61, 26 46 Z" fill="#87A69B" stroke="#34434E" stroke-width="1.3" />
+                <ellipse cx="48" cy="44" rx="14.5" ry="15" fill="#E6BEA5" stroke="#34434E" stroke-width="1.3" />
+                <path d="M 32 45 C 32 19, 64 19, 64 45 C 60 36, 54 33, 48 33 C 42 33, 36 36, 32 45 Z" fill="#5E7D72" stroke="#34434E" stroke-width="1.1" />
+                <ellipse cx="39" cy="48" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.5" />
+                <ellipse cx="57" cy="48" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.5" />
+                <g class="av-eye">
+                  <circle cx="42" cy="43" r="1.6" fill="#2D3740" />
+                  <circle cx="54" cy="43" r="1.6" fill="#2D3740" />
+                </g>
+                <circle cx="42" cy="43" r="4.3" fill="none" stroke="#34434E" stroke-width="1.2" />
+                <circle cx="54" cy="43" r="4.3" fill="none" stroke="#34434E" stroke-width="1.2" />
+                <line x1="46.3" y1="43" x2="49.7" y2="43" stroke="#34434E" stroke-width="1.2" />
+                <path d="M 44 50.5 Q 48 54, 52 50.5" fill="none" stroke="#2D3740" stroke-width="1.4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Karina Nurfitriana Firdani</h3>
+            <p class="team-role">Mahasiswi — Bimbingan dan Konseling</p>
+            <p class="team-desc">Bertugas mencari dan menyusun materi edukasi kesehatan mental serta pengembangan diri agar mudah dipahami siswa.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-avatar team-avatar-svg" aria-hidden="true">
+              <svg class="av-svg" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+                <rect width="96" height="96" fill="#F3ECE3" />
+                <path d="M 18 96 C 20 74, 34 66, 48 66 C 62 66, 76 74, 78 96 Z" fill="#C99A7E" stroke="#34434E" stroke-width="1.4" />
+                <path class="av-hijab" d="M 25 46 C 25 13, 71 13, 71 46 C 71 63, 66 74, 71 85 C 60 80, 44 79, 27 83 C 30 71, 25 61, 25 46 Z" fill="#D9B29A" stroke="#34434E" stroke-width="1.3" />
+                <path d="M 35 60 Q 48 69, 64 74" fill="none" stroke="#BC8D72" stroke-width="1.2" stroke-linecap="round" />
+                <ellipse cx="48" cy="44" rx="14.5" ry="15" fill="#F2D2BD" stroke="#34434E" stroke-width="1.3" />
+                <path d="M 32 45 C 32 19, 64 19, 64 45 C 60 36, 54 33, 48 33 C 42 33, 36 36, 32 45 Z" fill="#BC8D72" stroke="#34434E" stroke-width="1.1" />
+                <ellipse cx="39" cy="48" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.55" />
+                <ellipse cx="57" cy="48" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.55" />
+                <g class="av-eye" style="animation-delay: 1.8s;">
+                  <circle cx="42" cy="43" r="1.7" fill="#2D3740" />
+                  <circle cx="54" cy="43" r="1.7" fill="#2D3740" />
+                </g>
+                <path d="M 43 50 Q 48 54.5, 53 50" fill="none" stroke="#2D3740" stroke-width="1.4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Idzma Putri Fatia</h3>
+            <p class="team-role">Mahasiswi — Bimbingan dan Konseling</p>
+            <p class="team-desc">Bertugas membangun pondasi web serta merancang pertanyaan refleksi diri, catatan suasana hati, dan kuis interaktif untuk membantu siswa mengenal diri.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-avatar team-avatar-svg" aria-hidden="true">
+              <svg class="av-svg" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+                <rect width="96" height="96" fill="#E8EEF3" />
+                <path d="M 18 96 C 20 74, 34 66, 48 66 C 62 66, 76 74, 78 96 Z" fill="#6F879A" stroke="#34434E" stroke-width="1.4" />
+                <path class="av-hijab" d="M 26 46 C 26 13, 70 13, 70 46 C 70 62, 65 72, 68 83 C 58 77, 38 77, 28 83 C 31 72, 26 62, 26 46 Z" fill="#89A2B5" stroke="#34434E" stroke-width="1.3" />
+                <ellipse cx="48" cy="44" rx="14.5" ry="15" fill="#F2D2BD" stroke="#34434E" stroke-width="1.3" />
+                <path d="M 32 45 C 32 19, 64 19, 64 45 C 60 36, 54 33, 48 33 C 42 33, 36 36, 32 45 Z" fill="#7690A4" stroke="#34434E" stroke-width="1.1" />
+                <ellipse cx="39" cy="48" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.55" />
+                <ellipse cx="57" cy="48" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.55" />
+                <g class="av-eye" style="animation-delay: 3.1s;">
+                  <circle cx="42" cy="43" r="1.6" fill="#2D3740" />
+                  <circle cx="54" cy="43" r="1.6" fill="#2D3740" />
+                </g>
+                <path d="M 43.5 50.5 Q 48 54.5, 52.5 50.5" fill="none" stroke="#2D3740" stroke-width="1.4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Sesar Indah Lestari</h3>
+            <p class="team-role">Mahasiswi — Bimbingan dan Konseling</p>
+            <p class="team-desc">Bertugas menyusun informasi layanan BK sekolah, alur konsultasi, serta merapikan penyajian konten di seluruh halaman.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== KONTAK / CTA ===== -->
+      <section class="contact-box" aria-labelledby="judul-kontak">
+        <h2 id="judul-kontak">Ingin mulai bercerita?</h2>
+        <p>Untuk konsultasi sungguhan, datanglah ke ruang Guru BK sekolahmu atau hubungi orang dewasa yang kamu percaya. Kalau kamu hanya ingin mencoba alurnya di demo ini, halaman konsultasi siap menemani.</p>
+        <a href="konsultasi.html" class="btn btn-primary">Ajukan Konsultasi →</a>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>“ Kamu nggak sendiri, selalu ada TemanBicara. ”</p>
+    <nav class="footer-nav" aria-label="Tautan footer">
+      <a href="index.html">Beranda</a>
+      <a href="refleksi.html">Refleksi</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="konsultasi.html">Konsultasi</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="login.html">Profil</a>
+    </nav>
+    <p class="footer-note">Demo edukasi · Bukan pengganti layanan profesional · Data tersimpan di perangkatmu.</p>
+    <small>© 2026 TemanBicara · Ruang aman untuk belajar, berbagi, dan tumbuh bersama.</small>
+  </footer>
+
+  <script src="Animasi.js"></script>
+</body>
+</html>

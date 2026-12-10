@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e5a4c">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Ruang refleksi TemanBicara untuk mengenali suasana hati dan menulis refleksi pribadi.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232e5a4c'/%3E%3Cpath d='M9 14.5C9 11.46 12.13 9 16 9s7 2.46 7 5.5S19.87 20 16 20c-.86 0-1.69-.12-2.45-.35L9.5 22l.95-3.22C9.54 17.64 9 16.14 9 14.5Z' fill='none' stroke='%23f7f5f0' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <title>Ruang Refleksi – TemanBicara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="refleksi.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><span class="brand-text"><strong>TemanBicara</strong><small>Bersama Mengatasi Masalah</small></span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Beranda</a><a href="refleksi.html" class="active" aria-current="page">Refleksi</a><a href="edukasi.html">Edukasi</a><a href="layanan.html">Layanan</a><a href="konsultasi.html">Konsultasi</a><a href="tentang.html">Tentang Kami</a><a href="login.html" class="btn btn-primary nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="reflection-page">
+    <section class="reflection-hero">
+      <div class="container reflection-hero-inner">
+        <div>
+          <span class="eyebrow">RUANG KECIL UNTUK DIRIMU</span>
+          <h1>Berhenti sejenak,<br><span>kenali perasaanmu.</span></h1>
+          <p>Tidak perlu selalu punya jawaban. Kamu bisa mulai dengan mengenali apa yang sedang dirasakan hari ini.</p>
+        </div>
+        <div class="reflection-hero-art">
+          <svg
+            class="ref-editorial-svg"
+            viewBox="0 0 280 192"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Ilustrasi jeda tenang di tepi jendela sambil menulis jurnal refleksi dan menikmati teh hangat"
+          >
+            <defs>
+              <clipPath id="refWindowClip">
+                <path d="M 38 144 L 38 78 A 56 50 0 0 1 150 78 L 150 144 Z" />
+              </clipPath>
+              <style>
+                .ref-editorial-svg .rf-cloud-1 {
+                  animation: rfCloudDrift 14s ease-in-out infinite;
+                }
+                .ref-editorial-svg .rf-cloud-2 {
+                  animation: rfCloudDrift 18s ease-in-out infinite reverse;
+                }
+                @keyframes rfCloudDrift {
+                  0%, 100% { transform: translateX(0px); }
+                  50%      { transform: translateX(14px); }
+                }
+                .ref-editorial-svg .rf-sun {
+                  transform-origin: 118px 66px;
+                  animation: rfSunPulse 6s ease-in-out infinite;
+                }
+                @keyframes rfSunPulse {
+                  0%, 100% { opacity: 0.75; transform: scale(0.96); }
+                  50%      { opacity: 1; transform: scale(1.06); }
+                }
+                .ref-editorial-svg .rf-plant {
+                  transform-origin: 62px 132px;
+                  animation: rfPlantSway 5.8s ease-in-out infinite;
+                }
+                @keyframes rfPlantSway {
+                  0%, 100% { transform: rotate(0deg); }
+                  50%      { transform: rotate(3.2deg); }
+                }
+                .ref-editorial-svg .rf-steam-1 {
+                  animation: rfSteamRise 3.8s ease-in-out infinite;
+                }
+                .ref-editorial-svg .rf-steam-2 {
+                  animation: rfSteamRise 3.8s ease-in-out infinite 1.6s;
+                }
+                @keyframes rfSteamRise {
+                  0%   { transform: translateY(4px); opacity: 0; }
+                  35%  { opacity: 0.7; }
+                  100% { transform: translateY(-11px); opacity: 0; }
+                }
+                .ref-editorial-svg .rf-head {
+                  transform-origin: 188px 92px;
+                  animation: rfHeadCalm 6.4s ease-in-out infinite;
+                }
+                @keyframes rfHeadCalm {
+                  0%, 100% { transform: rotate(0deg); }
+                  45%      { transform: rotate(-2.5deg); }
+                  75%      { transform: rotate(1.2deg); }
+                }
+                .ref-editorial-svg .rf-eyes {
+                  transform-origin: 180px 76px;
+                  animation: rfBlink 5.4s infinite;
+                }
+                @keyframes rfBlink {
+                  0%, 93%, 100% { transform: scaleY(1); }
+                  96%           { transform: scaleY(0.1); }
+                }
+                .ref-editorial-svg .rf-float-1 {
+                  animation: rfFloatUp 4.8s ease-in-out infinite;
+                }
+                .ref-editorial-svg .rf-float-2 {
+                  animation: rfFloatUp 5.4s ease-in-out infinite 1.5s;
+                }
+                .ref-editorial-svg .rf-float-3 {
+                  animation: rfFloatUp 4.4s ease-in-out infinite 2.6s;
+                }
+                @keyframes rfFloatUp {
+                  0%, 100% { transform: translateY(0px); opacity: 0.65; }
+                  50%      { transform: translateY(-6px); opacity: 1; }
+                }
+                @media (prefers-reduced-motion: reduce) {
+                  .ref-editorial-svg * { animation: none !important; }
+                }
+              </style>
+            </defs>
+
+            <!-- Latar kartu editorial -->
+            <rect x="1.5" y="1.5" width="277" height="189" rx="16" fill="#EAECE8" stroke="#D9DED9" stroke-width="1.2" />
+
+            <!-- Jendela lengkung sore -->
+            <path d="M 38 144 L 38 78 A 56 50 0 0 1 150 78 L 150 144 Z" fill="#EAF1F4" stroke="#34434E" stroke-width="1.2" />
+            <g clip-path="url(#refWindowClip)">
+              <!-- Cahaya sore lembut -->
+              <circle class="rf-sun" cx="118" cy="66" r="18" fill="#F2E6C2" />
+              <circle cx="118" cy="66" r="11" fill="#F8EFC8" />
+              <!-- Awan pelan -->
+              <g class="rf-cloud-1" opacity="0.92">
+                <path d="M 46 86 H 82 A 7 7 0 0 0 82 72 A 10 10 0 0 0 64 68 A 8 8 0 0 0 46 86 Z" fill="#FFFFFF" />
+              </g>
+              <g class="rf-cloud-2" opacity="0.8">
+                <path d="M 98 106 H 134 A 6 6 0 0 0 134 94 A 9 9 0 0 0 116 90 A 7 7 0 0 0 98 106 Z" fill="#FFFFFF" />
+              </g>
+            </g>
+            <!-- Bingkai kaca jendela -->
+            <line x1="94" y1="28" x2="94" y2="144" stroke="#CFD9D4" stroke-width="1.4" />
+            <line x1="38" y1="92" x2="150" y2="92" stroke="#CFD9D4" stroke-width="1.4" />
+            <path d="M 38 144 L 38 78 A 56 50 0 0 1 150 78 L 150 144 Z" fill="none" stroke="#34434E" stroke-width="1.2" />
+
+            <!-- Tepi jendela / meja kecil -->
+            <rect x="26" y="142" width="136" height="8" rx="4" fill="#DFD5C5" stroke="#34434E" stroke-width="1.2" />
+            <line x1="20" y1="168" x2="260" y2="168" stroke="#CBD2CC" stroke-width="1.5" stroke-linecap="round" />
+
+            <!-- Tanaman pot di tepi jendela -->
+            <g class="rf-plant">
+              <path d="M 62 128 C 52 116, 48 106, 52 96 C 60 102, 62 114, 62 128 Z" fill="#7D9B8B" stroke="#34434E" stroke-width="1.1" />
+              <path d="M 62 128 C 63 110, 68 99, 75 94 C 76 107, 70 118, 62 128 Z" fill="#9BB5A6" stroke="#34434E" stroke-width="1.1" />
+            </g>
+            <path d="M 52 126 L 72 126 L 69 142 L 55 142 Z" fill="#C99A7E" stroke="#34434E" stroke-width="1.2" />
+
+            <!-- Cangkir teh hangat di tepi jendela -->
+            <rect x="108" y="128" width="16" height="14" rx="3" fill="#FBFBF8" stroke="#34434E" stroke-width="1.2" />
+            <path d="M 124 131 C 129 131, 129 139, 124 139" fill="none" stroke="#34434E" stroke-width="1.2" />
+            <path class="rf-steam-1" d="M 114 123 Q 111 117, 115 112 Q 118 107, 114 102" fill="none" stroke="#8FA4B3" stroke-width="1.2" stroke-linecap="round" />
+            <path class="rf-steam-2" d="M 119 124 Q 122 118, 118 113 Q 115 108, 119 104" fill="none" stroke="#8FA4B3" stroke-width="1.1" stroke-linecap="round" />
+
+            <!-- Karakter duduk tenang membaca/menulis jurnal -->
+            <g id="ref-character">
+              <!-- Kursi santai -->
+              <line x1="176" y1="146" x2="172" y2="168" stroke="#34434E" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="234" y1="146" x2="238" y2="168" stroke="#34434E" stroke-width="1.8" stroke-linecap="round" />
+              <rect x="218" y="92" width="24" height="54" rx="11" fill="#D3DBD6" stroke="#34434E" stroke-width="1.2" />
+              <rect x="168" y="138" width="74" height="13" rx="6.5" fill="#DCE3DF" stroke="#34434E" stroke-width="1.2" />
+
+              <!-- Kaki & celana -->
+              <path d="M 206 132 L 166 132 C 158 132, 154 137, 152 145 L 146 164 L 158 166 L 165 144 L 206 144 Z" fill="#465563" stroke="#34434E" stroke-width="1.2" />
+              <path d="M 146 164 L 136 164 C 133 164, 132 168, 138 168 L 156 168 Z" fill="#2D3740" />
+
+              <!-- Sweater sage -->
+              <path d="M 178 96 C 180 86, 214 86, 216 98 L 220 138 L 174 138 Z" fill="#6F8F84" stroke="#34434E" stroke-width="1.2" />
+              <rect x="188" y="80" width="11" height="13" rx="4" fill="#F2D2BD" stroke="#34434E" stroke-width="1.2" />
+
+              <!-- Kepala tenang -->
+              <g class="rf-head">
+                <path d="M 176 74 C 176 54, 212 54, 213 76 C 213 84, 206 88, 198 89 L 180 86 Z" fill="#2D3740" />
+                <circle cx="192" cy="75" r="15.5" fill="#F2D2BD" stroke="#34434E" stroke-width="1.2" />
+                <path d="M 177 71 C 182 58, 206 58, 210 73 C 202 68, 189 65, 177 71 Z" fill="#2D3740" />
+                <circle cx="207" cy="76" r="3.4" fill="#F2D2BD" stroke="#34434E" stroke-width="1.1" />
+                <ellipse cx="187" cy="80" rx="2.8" ry="1.6" fill="#E3A39B" opacity="0.5" />
+                <g class="rf-eyes">
+                  <circle cx="182" cy="75" r="1.4" fill="#2D3740" />
+                  <circle cx="189" cy="75" r="1.4" fill="#2D3740" />
+                </g>
+                <path d="M 181 81.5 Q 185 84.5, 189 81.5" fill="none" stroke="#2D3740" stroke-width="1.2" stroke-linecap="round" />
+              </g>
+
+              <!-- Tangan memegang buku jurnal terbuka di pangkuan -->
+              <path d="M 196 102 C 192 116, 182 122, 164 121 L 166 112 C 178 113, 184 108, 187 98 Z" fill="#6F8F84" stroke="#34434E" stroke-width="1.2" />
+              <circle cx="163" cy="117" r="4.2" fill="#F2D2BD" stroke="#34434E" stroke-width="1.1" />
+              <!-- Buku jurnal terbuka -->
+              <path d="M 142 117 L 164 114 L 178 122 L 156 126 Z" fill="#FFFFFF" stroke="#34434E" stroke-width="1.2" stroke-linejoin="round" />
+              <line x1="154" y1="117" x2="165" y2="122" stroke="#2E5A4C" stroke-width="1.1" stroke-linecap="round" />
+            </g>
+
+            <!-- Gelembung perasaan & kilau refleksi melayang -->
+            <g class="rf-float-1">
+              <circle cx="170" cy="40" r="10" fill="#FFFFFF" stroke="#5E7D73" stroke-width="1.1" />
+              <path d="M 170 44 C 170 44, 165 40.8, 165 38.2 C 165 36.8, 166.1 35.8, 167.4 35.8 C 168.4 35.8, 169.3 36.4, 170 37.2 C 170.7 36.4, 171.6 35.8, 172.6 35.8 C 173.9 35.8, 175 36.8, 175 38.2 C 175 40.8, 170 44, 170 44 Z" fill="#D97E73" />
+            </g>
+            <g class="rf-float-2">
+              <path d="M 224 38 L 225.7 42.3 L 230 44 L 225.7 45.7 L 224 50 L 222.3 45.7 L 218 44 L 222.3 42.3 Z" fill="#2E5A4C" />
+            </g>
+            <circle class="rf-float-3" cx="244" cy="64" r="3.4" fill="#9EC0D9" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="container reflection-layout" aria-label="Aktivitas refleksi diri">
+      <div class="reflection-main">
+        <article class="reflection-card mood-card">
+          <div class="section-kicker">01 · CEK SUASANA HATI</div>
+          <h2>Bagaimana perasaanmu hari ini?</h2>
+          <p class="muted">Pilih yang paling mendekati. Semua perasaan boleh hadir.</p>
+          <div class="mood-options" role="group" aria-label="Pilih suasana hati">
+            <button class="mood-option" type="button" data-mood="Senang" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2.5 4 2.5 4-2.5 4-2.5"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg><small>Senang</small></button>
+            <button class="mood-option" type="button" data-mood="Tenang" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 14.5s1.2 1 3 1 3-1 3-1"/><path d="M8 10c.5-.6 1.5-.6 2 0"/><path d="M14 10c.5-.6 1.5-.6 2 0"/></svg><small>Tenang</small></button>
+            <button class="mood-option" type="button" data-mood="Biasa saja" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="9" y1="15" x2="15" y2="15"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg><small>Biasa saja</small></button>
+            <button class="mood-option" type="button" data-mood="Lelah" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 16c1-.8 2-.8 3-.8s2 0 3 .8"/><line x1="8" y1="10" x2="10.5" y2="10"/><line x1="13.5" y1="10" x2="16" y2="10"/></svg><small>Lelah</small></button>
+            <button class="mood-option" type="button" data-mood="Kurang baik" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 16s-1.5-2-4-2-4 2-4 2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg><small>Kurang baik</small></button>
+          </div>
+          <p id="moodFeedback" class="inline-feedback" aria-live="polite">Pilihanmu hanya tersimpan di perangkat ini.</p>
+        </article>
+
+        <article class="reflection-card journal-card">
+          <div class="section-kicker">02 · CATATAN PRIBADI</div>
+          <h2>Apa yang ingin kamu ceritakan?</h2>
+          <p class="muted">Tuliskan hal yang kamu syukuri, pikirkan, atau ingin lakukan. Tidak harus panjang.</p>
+          <label class="sr-only" for="journalText">Catatan refleksi</label>
+          <textarea id="journalText" rows="5" maxlength="1200" placeholder="Hari ini aku merasa... Hal yang ingin aku coba besok adalah..."></textarea>
+          <div class="journal-actions"><span id="charCount">0/1200</span><button class="btn btn-primary" id="saveReflection" type="button">Simpan catatan</button></div>
+          <p class="privacy-note">Catatan disimpan di browser perangkatmu, bukan dikirim ke server. Hindari menuliskan informasi sangat pribadi.</p>
+          <p id="saveFeedback" class="inline-feedback" aria-live="polite"></p>
+        </article>
+
+        <article class="reflection-card prompt-card">
+          <div class="section-kicker">03 · PERTANYAAN HARI INI</div>
+          <div class="prompt-icon">✦</div>
+          <h2 id="dailyPrompt">Hal kecil apa yang sudah kamu lakukan dengan baik hari ini?</h2>
+          <p class="muted" id="promptSource">Pertanyaan refleksi untuk menemani harimu.</p>
+          <button class="text-button" id="newPrompt" type="button">Tampilkan pertanyaan lain ↗</button>
+        </article>
+
+        <article class="reflection-card history-card" id="reflectionHistoryCard">
+          <div class="history-head">
+            <div>
+              <div class="section-kicker">04 · RIWAYAT CATATAN</div>
+              <h2>Catatan yang tersimpan</h2>
+            </div>
+            <button class="text-button" id="exportReflection" type="button" hidden>Unduh (.txt) ↓</button>
+          </div>
+          <div class="history-list" id="reflectionHistoryList">
+            <p class="muted">Belum ada catatan refleksi tersimpan di perangkat ini.</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="reflection-side">
+        <article class="reflection-card summary-card">
+          <div class="section-kicker">RINGKASAN DIRI</div>
+          <h2>Jejak refleksimu</h2>
+          <div class="summary-number"><strong id="reflectionCount">0</strong><span>catatan tersimpan</span></div>
+          <div class="week-bars" id="weekBars" aria-label="Aktivitas refleksi tujuh hari terakhir"></div>
+          <p class="muted small">Ringkasan ini dibuat dari catatan yang tersimpan di perangkatmu.</p>
+        </article>
+        <article class="reflection-card gentle-card">
+          <span class="gentle-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+          <h3>Ingat, ya.</h3>
+          <p>Mengenali perasaan bukan berarti harus menyelesaikan semuanya sendirian. Jika ada hal yang terasa berat, kamu boleh berbicara dengan orang dewasa tepercaya atau Guru BK.</p>
+          <a href="konsultasi.html" class="btn btn-outline">Ajukan konsultasi BK</a>
+        </article>
+        <button class="clear-local" id="clearReflection" type="button">Hapus catatan dari perangkat ini</button>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>“ Setiap Cerita Berharga, Setiap Masalah Bisa Kita Atasi Bersama. ”</p>
+    <nav class="footer-nav" aria-label="Tautan footer">
+      <a href="index.html">Beranda</a>
+      <a href="refleksi.html">Refleksi</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="konsultasi.html">Konsultasi</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="login.html">Profil</a>
+    </nav>
+    <p class="footer-note">Demo edukasi · Bukan pengganti layanan profesional · Data tersimpan di perangkatmu.</p>
+    <small>© 2026 TemanBicara · Ruang aman untuk belajar, berbagi, dan tumbuh bersama.</small>
+  </footer>
+  <script src="Animasi.js"></script>
+  <script src="js/refleksi.js"></script>
+</body>
+</html>

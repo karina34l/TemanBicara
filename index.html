@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e5a4c">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="TemanBicara — ruang aman untuk edukasi BK, konsultasi, dan refleksi diri bersama mengatasi masalah.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232e5a4c'/%3E%3Cpath d='M9 14.5C9 11.46 12.13 9 16 9s7 2.46 7 5.5S19.87 20 16 20c-.86 0-1.69-.12-2.45-.35L9.5 22l.95-3.22C9.54 17.64 9 16.14 9 14.5Z' fill='none' stroke='%23f7f5f0' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <title>TemanBicara – Bersama Mengatasi Masalah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="refleksi.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>TemanBicara</strong>
+          <small>Bersama Mengatasi Masalah</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="active" aria-current="page">Beranda</a>
+        <a href="refleksi.html">Refleksi</a>
+        <a href="edukasi.html">Edukasi</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="konsultasi.html">Konsultasi</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="login.html" class="btn btn-primary nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>TemanBicara</h1>
+          <h2>Bersama Mengatasi Masalah</h2>
+          <p>Ruang aman untuk belajar, berbagi, dan mendapatkan dukungan dalam menghadapi berbagai permasalahan di sekolah maupun kehidupan sehari-hari.</p>
+          <div class="hero-actions">
+            <a href="edukasi.html" class="btn btn-primary">Jelajahi Sekarang →</a>
+            <a href="konsultasi.html" class="btn btn-outline">Konsultasi BK</a>
+          </div>
+          <ul class="hero-badges" aria-label="Nilai TemanBicara">
+            <li>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Privasi terjaga
+            </li>
+            <li>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Tanpa menghakimi
+            </li>
+            <li>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              Untuk siswa
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <svg
+            class="hero-editorial-svg bk-scene"
+            viewBox="0 0 560 360"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Ilustrasi dua karakter berbincang hangat di ruang konseling TemanBicara"
+          >
+            <defs>
+              <style>
+                .bk-scene .card-bg { fill: #EAECE8; stroke: #D9DED9; stroke-width: 1; }
+                .bk-scene .arch-window { fill: #F5F6F2; }
+                .bk-scene .window-line { stroke: #E1E5DF; stroke-width: 1.5; fill: none; }
+                .bk-scene .floor-line { stroke: #CBD2CC; stroke-width: 1.6; stroke-linecap: round; }
+
+                .bk-scene .top-label {
+                  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+                  font-size: 9px;
+                  font-weight: 600;
+                  letter-spacing: 2.2px;
+                  fill: #536069;
+                  text-anchor: middle;
+                }
+                .bk-scene .bottom-caption {
+                  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+                  font-style: italic;
+                  font-size: 13.5px;
+                  fill: #3E4850;
+                  text-anchor: middle;
+                }
+
+                .bk-scene .chair-back { fill: #D3DBD6; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .chair-seat { fill: #DCE3DF; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .chair-leg { stroke: #34434E; stroke-width: 2; stroke-linecap: round; }
+                .bk-scene .table-top { fill: #DFD5C5; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .pot { fill: #C99A7E; stroke: #34434E; stroke-width: 1.2; }
+                .bk-scene .leaf-dark { fill: #7D9B8B; stroke: #34434E; stroke-width: 1.1; }
+                .bk-scene .leaf-light { fill: #9BB5A6; stroke: #34434E; stroke-width: 1.1; }
+                .bk-scene .mug { fill: #FBFBF8; stroke: #34434E; stroke-width: 1.2; }
+                .bk-scene .steam { fill: none; stroke: #8FA4B3; stroke-width: 1.2; stroke-linecap: round; opacity: 0; }
+
+                .bk-scene .skin-1 { fill: #F2D2BD; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .skin-2 { fill: #E6BEA5; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .hair { fill: #2D3740; stroke: #2D3740; stroke-width: 1; }
+                .bk-scene .sweater-left { fill: #9EC0D9; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .cardigan-right { fill: #6F8F84; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .shirt-inner { fill: #F5F6F2; stroke: #34434E; stroke-width: 1.1; }
+                .bk-scene .pants-dark { fill: #465563; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .pants-warm { fill: #5B666B; stroke: #34434E; stroke-width: 1.3; }
+                .bk-scene .shoe { fill: #2D3740; }
+                .bk-scene .face-stroke { fill: none; stroke: #2D3740; stroke-width: 1.3; stroke-linecap: round; }
+                .bk-scene .eye { fill: #2D3740; }
+                .bk-scene .blush { fill: #E3A39B; opacity: 0.45; }
+                .bk-scene .glasses { fill: none; stroke: #34434E; stroke-width: 1.1; }
+
+                .bk-scene .bubble-left { fill: #D9E8F4; stroke: #4A6A82; stroke-width: 1.2; }
+                .bk-scene .bubble-right { fill: #FFFFFF; stroke: #5E7D73; stroke-width: 1.2; }
+                .bk-scene .heart-icon { fill: #D97E73; }
+
+                .bk-scene .plant-leaves {
+                  transform-origin: 64px 252px;
+                  animation: swayPlant 6s ease-in-out infinite;
+                }
+                @keyframes swayPlant {
+                  0%, 100% { transform: rotate(0deg); }
+                  50% { transform: rotate(2.8deg); }
+                }
+
+                .bk-scene .steam-1 { animation: riseSteam 3.6s ease-in-out infinite; }
+                .bk-scene .steam-2 { animation: riseSteam 3.6s ease-in-out infinite 1.4s; }
+                @keyframes riseSteam {
+                  0%   { transform: translateY(4px); opacity: 0; }
+                  30%  { opacity: 0.65; }
+                  80%  { transform: translateY(-10px); opacity: 0.25; }
+                  100% { transform: translateY(-14px); opacity: 0; }
+                }
+
+                .bk-scene .head-left {
+                  transform-origin: 158px 165px;
+                  animation: talkNodLeft 6s ease-in-out infinite;
+                }
+                @keyframes talkNodLeft {
+                  0%, 100% { transform: rotate(0deg); }
+                  20%      { transform: rotate(3.2deg); }
+                  40%      { transform: rotate(-1.5deg); }
+                  65%      { transform: rotate(1deg); }
+                }
+
+                .bk-scene .arm-left-gesture {
+                  transform-origin: 168px 190px;
+                  animation: gestureHand 6s ease-in-out infinite;
+                }
+                @keyframes gestureHand {
+                  0%, 100% { transform: rotate(0deg); }
+                  22%      { transform: rotate(-6deg); }
+                  42%      { transform: rotate(2deg); }
+                  60%      { transform: rotate(0deg); }
+                }
+
+                .bk-scene .head-right {
+                  transform-origin: 402px 164px;
+                  animation: listenNodRight 6s ease-in-out infinite;
+                }
+                @keyframes listenNodRight {
+                  0%, 45%, 100% { transform: rotate(0deg); }
+                  58%           { transform: rotate(-4deg); }
+                  72%           { transform: rotate(1deg); }
+                  84%           { transform: rotate(-3deg); }
+                }
+
+                .bk-scene .eyes-left {
+                  transform-origin: 168px 140px;
+                  animation: blink 5.2s infinite;
+                }
+                .bk-scene .eyes-right {
+                  transform-origin: 392px 138px;
+                  animation: blink 6.4s infinite 1.8s;
+                }
+                @keyframes blink {
+                  0%, 94%, 100% { transform: scaleY(1); }
+                  97%           { transform: scaleY(0.1); }
+                }
+
+                .bk-scene .bubble-group-left {
+                  transform-origin: 218px 118px;
+                  animation: popBubbleLeft 6s ease-in-out infinite;
+                }
+                @keyframes popBubbleLeft {
+                  0%        { opacity: 0; transform: scale(0.82) translateY(6px); }
+                  10%, 48%  { opacity: 1; transform: scale(1) translateY(0); }
+                  56%, 100% { opacity: 0.25; transform: scale(0.95) translateY(-2px); }
+                }
+
+                .bk-scene .bubble-group-right {
+                  transform-origin: 342px 136px;
+                  animation: popBubbleRight 6s ease-in-out infinite;
+                }
+                @keyframes popBubbleRight {
+                  0%, 42%   { opacity: 0.2; transform: scale(0.92) translateY(4px); }
+                  54%, 90%  { opacity: 1; transform: scale(1) translateY(0); }
+                  100%      { opacity: 0.2; transform: scale(0.92) translateY(4px); }
+                }
+
+                .bk-scene .dot-1 { animation: waveDot 1.4s ease-in-out infinite; }
+                .bk-scene .dot-2 { animation: waveDot 1.4s ease-in-out infinite 0.2s; }
+                .bk-scene .dot-3 { animation: waveDot 1.4s ease-in-out infinite 0.4s; }
+                @keyframes waveDot {
+                  0%, 100% { transform: translateY(0px); opacity: 0.45; }
+                  50%      { transform: translateY(-2.5px); opacity: 1; }
+                }
+
+                @media (prefers-reduced-motion: reduce) {
+                  .bk-scene .plant-leaves, .bk-scene .steam-1, .bk-scene .steam-2,
+                  .bk-scene .head-left, .bk-scene .arm-left-gesture, .bk-scene .head-right,
+                  .bk-scene .eyes-left, .bk-scene .eyes-right,
+                  .bk-scene .bubble-group-left, .bk-scene .bubble-group-right,
+                  .bk-scene .dot-1, .bk-scene .dot-2, .bk-scene .dot-3 {
+                    animation: none !important;
+                  }
+                  .bk-scene .bubble-group-left, .bk-scene .bubble-group-right { opacity: 1; }
+                }
+              </style>
+            </defs>
+
+            <!-- Latar Kartu -->
+            <rect class="card-bg" x="1" y="1" width="558" height="358" rx="14" />
+
+            <!-- Jendela Lengkungan Lembut di Latar Belakang -->
+            <path class="arch-window" d="M 160 288 L 160 150 A 120 105 0 0 1 400 150 L 400 288 Z" />
+            <line class="window-line" x1="280" y1="45" x2="280" y2="288" />
+            <line class="window-line" x1="160" y1="165" x2="400" y2="165" />
+
+            <!-- Label Atas -->
+            <text class="top-label" x="280" y="34">RUANG DIALOG · BIMBINGAN &amp; KONSELING</text>
+
+            <!-- Garis Lantai -->
+            <line class="floor-line" x1="36" y1="288" x2="524" y2="288" />
+
+            <!-- Tanaman Pot di Kiri -->
+            <g id="potted-plant">
+              <g class="plant-leaves">
+                <path class="leaf-dark" d="M 64 252 C 52 232, 42 222, 46 206 C 58 214, 64 230, 64 252 Z" />
+                <path class="leaf-light" d="M 64 252 C 62 224, 64 202, 74 190 C 78 206, 74 232, 64 252 Z" />
+                <path class="leaf-dark" d="M 64 252 C 74 234, 86 226, 90 214 C 78 216, 70 232, 64 252 Z" />
+              </g>
+              <path class="pot" d="M 48 252 L 80 252 L 75 288 L 53 288 Z" />
+              <rect class="pot" x="45" y="246" width="38" height="7" rx="2.5" />
+            </g>
+
+            <!-- Lampu Berdiri Minimalis di Kanan -->
+            <g id="floor-lamp">
+              <line x1="496" y1="158" x2="496" y2="288" stroke="#34434E" stroke-width="1.8" />
+              <line x1="482" y1="288" x2="510" y2="288" stroke="#34434E" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M 480 160 L 486 132 L 506 132 L 512 160 Z" fill="#E8DFC8" stroke="#34434E" stroke-width="1.3" />
+              <polygon points="480,160 512,160 526,216 466,216" fill="#F2E6C2" opacity="0.22" />
+            </g>
+
+            <!-- Meja Kecil di Tengah + Dua Cangkir Hangat -->
+            <g id="coffee-table">
+              <line class="chair-leg" x1="252" y1="244" x2="246" y2="288" />
+              <line class="chair-leg" x1="308" y1="244" x2="314" y2="288" />
+              <rect class="table-top" x="236" y="236" width="88" height="9" rx="4" />
+
+              <rect class="mug" x="252" y="220" width="16" height="16" rx="3" />
+              <path d="M 252 224 C 247 224, 247 232, 252 232" fill="none" stroke="#34434E" stroke-width="1.2" />
+              <path class="steam steam-1" d="M 258 215 Q 255 209, 259 204 Q 262 199, 258 194" />
+
+              <rect class="mug" x="292" y="220" width="16" height="16" rx="3" />
+              <path d="M 308 224 C 313 224, 313 232, 308 232" fill="none" stroke="#34434E" stroke-width="1.2" />
+              <path class="steam steam-2" d="M 300 215 Q 303 209, 299 204 Q 296 199, 300 194" />
+            </g>
+
+            <!-- Karakter Kiri (Siswa / Teman Bercerita) -->
+            <g id="character-left">
+              <line class="chair-leg" x1="112" y1="252" x2="106" y2="288" />
+              <line class="chair-leg" x1="186" y1="252" x2="192" y2="288" />
+              <rect class="chair-back" x="98" y="168" width="32" height="74" rx="14" />
+
+              <path class="pants-dark" d="M 142 226 L 194 226 C 204 226, 210 232, 212 242 L 220 280 L 204 282 L 194 244 L 142 244 Z" />
+              <path class="shoe" d="M 204 280 L 228 280 C 232 280, 234 288, 226 288 L 204 288 Z" />
+              <rect class="chair-seat" x="104" y="236" width="92" height="18" rx="9" />
+
+              <path class="sweater-left" d="M 134 176 C 134 164, 174 164, 178 178 L 184 236 L 130 236 Z" />
+              <rect class="skin-1" x="151" y="156" width="14" height="16" rx="5" />
+
+              <g class="head-left">
+                <path class="hair" d="M 136 138 C 136 116, 178 114, 180 136 C 180 144, 174 150, 168 152 L 140 152 Z" />
+                <circle class="skin-1" cx="160" cy="140" r="19" />
+                <path class="hair" d="M 140 136 C 144 120, 172 118, 178 131 C 169 128, 156 128, 146 138 Z" />
+                <circle class="skin-1" cx="141" cy="142" r="4" />
+                <ellipse class="blush" cx="164" cy="146" rx="3.5" ry="2" />
+                <g class="eyes-left">
+                  <circle class="eye" cx="166" cy="139" r="1.6" />
+                  <circle class="eye" cx="174" cy="139" r="1.6" />
+                </g>
+                <path class="face-stroke" d="M 166 147 Q 170 150, 174 147" />
+              </g>
+
+              <g class="arm-left-gesture">
+                <path class="sweater-left" d="M 152 184 C 158 202, 172 212, 198 206 L 196 195 C 178 198, 168 192, 164 180 Z" />
+                <circle class="skin-1" cx="201" cy="200" r="5.5" />
+              </g>
+            </g>
+
+            <!-- Karakter Kanan (Guru BK / Pendengar) -->
+            <g id="character-right">
+              <line class="chair-leg" x1="374" y1="252" x2="368" y2="288" />
+              <line class="chair-leg" x1="448" y1="252" x2="454" y2="288" />
+              <rect class="chair-back" x="430" y="168" width="32" height="74" rx="14" />
+
+              <path class="pants-warm" d="M 418 226 L 366 226 C 356 226, 350 232, 348 242 L 340 280 L 356 282 L 366 244 L 418 244 Z" />
+              <path class="shoe" d="M 356 280 L 332 280 C 328 280, 326 288, 334 288 L 356 288 Z" />
+              <rect class="chair-seat" x="364" y="236" width="92" height="18" rx="9" />
+
+              <path class="cardigan-right" d="M 382 178 C 386 164, 426 164, 426 176 L 430 236 L 376 236 Z" />
+              <path class="shirt-inner" d="M 392 172 L 404 172 L 398 206 Z" />
+              <rect class="skin-2" x="395" y="155" width="14" height="16" rx="5" />
+
+              <g class="head-right">
+                <circle class="hair" cx="422" cy="134" r="9" />
+                <path class="hair" d="M 380 136 C 382 114, 422 116, 422 140 L 392 150 Z" />
+                <circle class="skin-2" cx="400" cy="139" r="19" />
+                <path class="hair" d="M 382 132 C 390 120, 414 120, 419 138 C 410 132, 396 128, 382 132 Z" />
+                <circle class="skin-2" cx="419" cy="141" r="4" />
+                <ellipse class="blush" cx="395" cy="145" rx="3.5" ry="2" />
+                <g class="eyes-right">
+                  <circle class="eye" cx="386" cy="138" r="1.5" />
+                  <circle class="eye" cx="394" cy="138" r="1.5" />
+                </g>
+                <circle class="glasses" cx="386" cy="138" r="4.2" />
+                <circle class="glasses" cx="395" cy="138" r="4.2" />
+                <line class="glasses" x1="399" y1="138" x2="416" y2="140" />
+                <path class="face-stroke" d="M 386 146 Q 390 149.5, 394 146" />
+              </g>
+
+              <path class="cardigan-right" d="M 408 184 C 402 204, 390 214, 366 212 L 368 201 C 384 202, 392 195, 396 180 Z" />
+              <circle class="skin-2" cx="364" cy="206" r="5" />
+              <path d="M 344 216 L 372 212 L 378 223 L 350 227 Z" fill="#FBFBF8" stroke="#34434E" stroke-width="1.2" />
+            </g>
+
+            <!-- Balon Percakapan Animasi -->
+            <g class="bubble-group-left">
+              <path class="bubble-left" d="M 206 82 L 268 82 A 14 14 0 0 1 282 96 L 282 104 A 14 14 0 0 1 268 118 L 222 118 L 210 128 L 213 118 L 206 118 A 14 14 0 0 1 192 104 L 192 96 A 14 14 0 0 1 206 82 Z" />
+              <circle class="dot-1" cx="222" cy="100" r="3" fill="#4A6A82" />
+              <circle class="dot-2" cx="237" cy="100" r="3" fill="#4A6A82" />
+              <circle class="dot-3" cx="252" cy="100" r="3" fill="#4A6A82" />
+            </g>
+
+            <g class="bubble-group-right">
+              <path class="bubble-right" d="M 294 106 L 348 106 A 14 14 0 0 1 362 120 L 362 126 A 14 14 0 0 1 348 140 L 344 140 L 348 150 L 335 140 L 294 140 A 14 14 0 0 1 280 126 L 280 120 A 14 14 0 0 1 294 106 Z" />
+              <path class="heart-icon" d="M 321 129 C 321 129, 312 123.5, 312 119 C 312 116.5, 314 115, 316.5 115 C 318.2 115, 319.8 116, 321 117.5 C 322.2 116, 323.8 115, 325.5 115 C 328 115, 330 116.5, 330 119 C 330 123.5, 321 129, 321 129 Z" />
+            </g>
+
+            <!-- Kutipan Bawah -->
+            <text class="bottom-caption" x="280" y="330">Mendengar dengan tenang, bertumbuh bersama.</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FITUR ===== -->
+    <section class="container">
+      <ul class="features">
+        <li>
+          <span class="f-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </span>
+          <div><h3>Edukasi Seputar BK</h3><p>Pelajari berbagai informasi penting</p></div>
+        </li>
+        <li>
+          <span class="f-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <div><h3>Konsultasi dengan Guru BK</h3><p>Ajukan konsultasi secara mudah</p></div>
+        </li>
+        <li>
+          <span class="f-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </span>
+          <div><h3>Aktivitas Interaktif</h3><p>Kenali diri melalui kuis dan permainan</p></div>
+        </li>
+        <li>
+          <span class="f-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <div><h3>Komunitas Positif</h3><p>Berbagi cerita dan saling mendukung</p></div>
+        </li>
+        <li>
+          <span class="f-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </span>
+          <div><h3>Informasi Kegiatan</h3><p>Pantau jadwal kegiatan BK di sekolah</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== STATISTIK RINGKAS ===== -->
+    <section class="container home-stats" aria-label="Ringkasan TemanBicara">
+      <div class="home-stat"><strong>16</strong><span>Materi edukasi</span></div>
+      <div class="home-stat"><strong>8</strong><span>Pertanyaan refleksi</span></div>
+      <div class="home-stat"><strong>6</strong><span>Layanan BK</span></div>
+      <div class="home-stat"><strong>1</strong><span>Ruang aman untukmu</span></div>
+    </section>
+
+    <!-- ===== KARTU INFO ===== -->
+    <section class="container cards-section">
+      <div class="section-heading">
+        <span class="eyebrow">JELAJAHI TEMANBICARA</span>
+        <h2>Mulai dari yang paling kamu butuhkan.</h2>
+      </div>
+      <div class="cards">
+        <article class="card card-blue">
+          <div class="card-head">
+            <h3>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              Artikel Terbaru
+            </h3>
+            <a href="edukasi.html" class="link-all">Lihat Semua →</a>
+          </div>
+          <a href="Materi/stress.html" class="article">
+            <div class="article-thumb" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            </div>
+            <div>
+              <h4>Kenali Tanda-Tanda Stres pada Diri Sendiri</h4>
+              <p>Stres itu wajar, yang penting kita tahu cara mengelolanya dengan baik!</p>
+              <time datetime="2025-11-12">12 November 2025 · 5 menit baca</time>
+            </div>
+          </a>
+        </article>
+
+        <article class="card card-sky">
+          <div class="card-head">
+            <h3>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              Kuis Refleksi Diri
+            </h3>
+          </div>
+          <div class="quiz">
+            <div>
+              <p>Yuk, cari tahu lebih dalam tentang diri kamu!</p>
+              <a href="Quiz/Quiz.html" class="btn btn-primary" id="btnKuisHome">Mulai Kuis →</a>
+            </div>
+            <span class="quiz-icon" aria-hidden="true">
+              <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="card card-lilac">
+          <div class="card-head">
+            <h3>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              Pengumuman
+            </h3>
+            <a href="layanan.html" class="link-all">Lihat Layanan →</a>
+          </div>
+          <div class="announce">
+            <span class="announce-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <div>
+              <h4>Jadwal Konseling Kelompok (contoh)</h4>
+              <time datetime="2025-11-10">10 November 2025</time>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+        <!-- ===== FITUR REFLEKSI BARU ===== -->
+    <section class="container home-reflection-entry">
+      <div class="home-reflection-copy">
+        <span class="eyebrow">RUANG UNTUK DIRIMU</span>
+        <h2>Luangkan waktu untuk mengenali diri.</h2>
+        <p>Cek suasana hati, tulis refleksi singkat, dan lihat jejak aktivitasmu. Catatan tetap tersimpan di perangkatmu.</p>
+        <a class="btn btn-primary" href="refleksi.html">Buka Ruang Refleksi →</a>
+      </div>
+
+      <div class="home-reflection-mark" aria-hidden="true">
+        <svg
+          class="rf-journal"
+          viewBox="0 0 260 185"
+          xmlns="http://www.w3.org/2000/svg"
+          style="width: 100%; height: auto; display: block;"
+        >
+          <defs>
+            <style>
+              .rf-journal .c1-pen {
+                transform-origin: 186px 96px;
+                animation: c1Write 5.2s ease-in-out infinite;
+              }
+              @keyframes c1Write {
+                0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+                15%      { transform: translate(16px, 1px) rotate(-4deg); }
+                28%      { transform: translate(2px, 12px) rotate(2deg); }
+                45%      { transform: translate(20px, 13px) rotate(-4deg); }
+                58%      { transform: translate(4px, 24px) rotate(2deg); }
+                72%      { transform: translate(14px, 25px) rotate(-3deg); }
+                85%      { transform: translate(6px, -6px) rotate(6deg); }
+              }
+
+              .rf-journal .c1-line-1 {
+                stroke-dasharray: 44;
+                stroke-dashoffset: 44;
+                animation: c1DrawLine 5.2s ease-out infinite;
+              }
+              .rf-journal .c1-line-2 {
+                stroke-dasharray: 48;
+                stroke-dashoffset: 48;
+                animation: c1DrawLine2 5.2s ease-out infinite;
+              }
+              .rf-journal .c1-line-3 {
+                stroke-dasharray: 34;
+                stroke-dashoffset: 34;
+                animation: c1DrawLine3 5.2s ease-out infinite;
+              }
+              @keyframes c1DrawLine {
+                0%, 6%    { stroke-dashoffset: 44; opacity: 1; }
+                22%, 86%  { stroke-dashoffset: 0; opacity: 1; }
+                95%, 100% { stroke-dashoffset: 0; opacity: 0; }
+              }
+              @keyframes c1DrawLine2 {
+                0%, 28%   { stroke-dashoffset: 48; opacity: 1; }
+                46%, 86%  { stroke-dashoffset: 0; opacity: 1; }
+                95%, 100% { stroke-dashoffset: 0; opacity: 0; }
+              }
+              @keyframes c1DrawLine3 {
+                0%, 56%   { stroke-dashoffset: 34; opacity: 1; }
+                74%, 86%  { stroke-dashoffset: 0; opacity: 1; }
+                95%, 100% { stroke-dashoffset: 0; opacity: 0; }
+              }
+
+              .rf-journal .c1-mood-1 { animation: c1MoodPulse 4.5s ease-in-out infinite; }
+              .rf-journal .c1-mood-2 { animation: c1MoodPulse 4.5s ease-in-out infinite 1.5s; }
+              .rf-journal .c1-mood-3 { animation: c1MoodPulse 4.5s ease-in-out infinite 3s; }
+              @keyframes c1MoodPulse {
+                0%, 100% { opacity: 0.45; transform: scale(1); }
+                30%      { opacity: 1; transform: scale(1.18); }
+                60%      { opacity: 0.45; transform: scale(1); }
+              }
+
+              @media (prefers-reduced-motion: reduce) {
+                .rf-journal * { animation: none !important; }
+              }
+            </style>
+          </defs>
+
+          <!-- Latar organik lembut -->
+          <rect x="6" y="6" width="248" height="173" rx="16" fill="#f7f5f0" stroke="#e2ddd3" stroke-width="1" />
+          <circle cx="130" cy="95" r="68" fill="#e7f0ec" opacity="0.85" />
+
+          <!-- Sampul Buku Jurnal -->
+          <rect x="44" y="42" width="172" height="106" rx="10" fill="#2e5a4c" stroke="#1b1f1d" stroke-width="1.3" />
+
+          <!-- Pita Pembatas Buku -->
+          <path d="M 118 148 L 118 164 L 124 159 L 130 164 L 130 148 Z" fill="#d99a7e" stroke="#1b1f1d" stroke-width="1.1" />
+
+          <!-- Halaman Kiri -->
+          <path d="M 50 47 L 126 47 C 128 47, 130 49, 130 51 L 130 142 C 128 140, 125 139, 122 139 L 50 139 Z" fill="#ffffff" stroke="#1b1f1d" stroke-width="1.2" />
+
+          <!-- Halaman Kanan -->
+          <path d="M 210 47 L 134 47 C 132 47, 130 49, 130 51 L 130 142 C 132 140, 135 139, 138 139 L 210 139 Z" fill="#fbfbf8" stroke="#1b1f1d" stroke-width="1.2" />
+
+          <!-- Garis Tengah Lipatan -->
+          <line x1="130" y1="49" x2="130" y2="142" stroke="#cbc4b6" stroke-width="1.2" />
+
+          <!-- Isi Halaman Kiri: Cek Suasana Hati -->
+          <text x="62" y="65" font-family="Plus Jakarta Sans, sans-serif" font-size="7.5" font-weight="700" fill="#626863" letter-spacing="0.6">SUASANA HATI</text>
+          <circle class="c1-mood-1" cx="70" cy="81" r="6.5" fill="#2e5a4c" style="transform-origin: 70px 81px;" />
+          <circle class="c1-mood-2" cx="89" cy="81" r="6.5" fill="#d9a05b" style="transform-origin: 89px 81px;" />
+          <circle class="c1-mood-3" cx="108" cy="81" r="6.5" fill="#7fa3bd" style="transform-origin: 108px 81px;" />
+
+          <!-- Garis Catatan Halaman Kiri -->
+          <line x1="62" y1="102" x2="114" y2="102" stroke="#d4e2dc" stroke-width="2.2" stroke-linecap="round" />
+          <line x1="62" y1="113" x2="106" y2="113" stroke="#e2ddd3" stroke-width="2.2" stroke-linecap="round" />
+          <line x1="62" y1="124" x2="96" y2="124" stroke="#e2ddd3" stroke-width="2.2" stroke-linecap="round" />
+
+          <!-- Isi Halaman Kanan: Refleksi -->
+          <text x="144" y="65" font-family="Plus Jakarta Sans, sans-serif" font-size="7.5" font-weight="700" fill="#2e5a4c" letter-spacing="0.6">REFLEKSI</text>
+          <line x1="144" y1="81" x2="194" y2="81" stroke="#f0ede5" stroke-width="2" stroke-linecap="round" />
+          <line x1="144" y1="93" x2="196" y2="93" stroke="#f0ede5" stroke-width="2" stroke-linecap="round" />
+          <line x1="144" y1="105" x2="184" y2="105" stroke="#f0ede5" stroke-width="2" stroke-linecap="round" />
+
+          <!-- Garis Tinta Bergerak -->
+          <line class="c1-line-1" x1="144" y1="81" x2="188" y2="81" stroke="#2e5a4c" stroke-width="2.2" stroke-linecap="round" />
+          <line class="c1-line-2" x1="144" y1="93" x2="192" y2="93" stroke="#2e5a4c" stroke-width="2.2" stroke-linecap="round" />
+          <line class="c1-line-3" x1="144" y1="105" x2="178" y2="105" stroke="#4b7365" stroke-width="2.2" stroke-linecap="round" />
+
+          <!-- Pena Animasi -->
+          <g class="c1-pen">
+            <path d="M 164 80 L 194 50 L 201 57 L 171 87 L 161 90 Z" fill="#efe3b8" stroke="#1b1f1d" stroke-width="1.2" stroke-linejoin="round" />
+            <path d="M 190 54 L 194 50 L 201 57 L 197 61 Z" fill="#d99a7e" stroke="#1b1f1d" stroke-width="1.1" />
+            <polygon points="161,90 164,80 171,87" fill="#1b1f1d" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- ===== CTA AKHIR ===== -->
+    <section class="container home-cta">
+      <div class="home-cta-copy">
+        <span class="eyebrow">LANGKAH KECIL</span>
+        <h2>Kamu tidak harus menghadapi semuanya sendirian.</h2>
+        <p>Mulai dari membaca, refleksi, atau ngobrol dengan Guru BK. Semua langkah kecil berarti.</p>
+      </div>
+      <div class="home-cta-side">
+        <div class="home-cta-art" aria-hidden="true">
+          <svg class="cta-mugs-svg" viewBox="0 0 140 96" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <style>
+                .cta-mugs-svg .cm-steam-1 { animation: cmSteam 3.6s ease-in-out infinite; }
+                .cta-mugs-svg .cm-steam-2 { animation: cmSteam 3.6s ease-in-out infinite 1.5s; }
+                @keyframes cmSteam {
+                  0%   { transform: translateY(4px); opacity: 0; }
+                  35%  { opacity: 0.85; }
+                  100% { transform: translateY(-10px); opacity: 0; }
+                }
+                .cta-mugs-svg .cm-star { animation: cmTwinkle 4s ease-in-out infinite; }
+                @keyframes cmTwinkle {
+                  0%, 100% { opacity: 0.35; transform: scale(0.85); }
+                  50%      { opacity: 1; transform: scale(1.15); }
+                }
+                @media (prefers-reduced-motion: reduce) {
+                  .cta-mugs-svg * { animation: none !important; }
+                }
+              </style>
+            </defs>
+            <line x1="16" y1="80" x2="124" y2="80" stroke="#7FA396" stroke-width="1.6" stroke-linecap="round" />
+            <!-- Cangkir Kiri -->
+            <rect x="28" y="54" width="28" height="26" rx="5" fill="#F7F5F0" stroke="#1B1F1D" stroke-width="1.3" />
+            <path d="M 28 60 C 20 60, 20 72, 28 72" fill="none" stroke="#F7F5F0" stroke-width="2" />
+            <path class="cm-steam-1" d="M 40 46 Q 36 39, 41 33 Q 45 27, 40 22" fill="none" stroke="#B5D2C7" stroke-width="1.5" stroke-linecap="round" />
+            <!-- Cangkir Kanan -->
+            <rect x="84" y="54" width="28" height="26" rx="5" fill="#DFD5C5" stroke="#1B1F1D" stroke-width="1.3" />
+            <path d="M 112 60 C 120 60, 120 72, 112 72" fill="none" stroke="#DFD5C5" stroke-width="2" />
+            <path class="cm-steam-2" d="M 98 46 Q 102 39, 97 33 Q 93 27, 98 22" fill="none" stroke="#EFE3B8" stroke-width="1.5" stroke-linecap="round" />
+            <!-- Bintang hangat di tengah -->
+            <path class="cm-star" style="transform-origin: 70px 36px;" d="M 70 29 L 72 34 L 77 36 L 72 38 L 70 43 L 68 38 L 63 36 L 68 34 Z" fill="#EFE3B8" />
+          </svg>
+        </div>
+        <a href="konsultasi.html" class="btn btn-primary">Mulai konsultasi →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>“ Setiap Cerita Berharga, Setiap Masalah Bisa Kita Atasi Bersama. ”</p>
+    <nav class="footer-nav" aria-label="Tautan footer">
+      <a href="index.html">Beranda</a>
+      <a href="refleksi.html">Refleksi</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="konsultasi.html">Konsultasi</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="login.html">Profil</a>
+    </nav>
+    <p class="footer-note">Demo edukasi · Bukan pengganti layanan profesional · Data tersimpan di perangkatmu.</p>
+    <small>© 2026 TemanBicara · Ruang aman untuk belajar, berbagi, dan tumbuh bersama.</small>
+  </footer>
+  <script src="Animasi.js"></script>
+</body>
+</html>

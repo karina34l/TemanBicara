@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e5a4c">
+  <meta name="color-scheme" content="light">
+  <title>Ajukan Konsultasi – TemanBicara</title>
+  <meta name="description" content="Ajukan konsultasi BK TemanBicara lewat formulir sederhana. Website ini demo statis; pengajuan hanya tersimpan di perangkatmu.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232e5a4c'/%3E%3Cpath d='M9 14.5C9 11.46 12.13 9 16 9s7 2.46 7 5.5S19.87 20 16 20c-.86 0-1.69-.12-2.45-.35L9.5 22l.95-3.22C9.54 17.64 9 16.14 9 14.5Z' fill='none' stroke='%23f7f5f0' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- style.css = gaya bersama (navbar, tombol, footer) dari halaman Beranda -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>TemanBicara</strong>
+          <small>Bersama Mengatasi Masalah</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="refleksi.html">Refleksi</a>
+        <a href="edukasi.html">Edukasi</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="konsultasi.html" class="active" aria-current="page">Konsultasi</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="login.html" class="btn btn-primary nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container info-page">
+
+      <!-- ===== PAGE HEAD ===== -->
+      <section class="page-head page-head-split">
+        <div class="page-head-copy">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Beranda</a> <span>/</span> <strong>Konsultasi</strong>
+          </nav>
+          <h1>Ajukan Konsultasi</h1>
+          <p class="page-lead">Ceritakan sedikit tentang hal yang sedang kamu rasakan. Kamu bisa berhenti kapan saja—yang penting, langkah pertama ini terasa ringan buatmu.</p>
+        </div>
+        <div class="page-head-art" aria-hidden="true">
+          <svg class="cons-editorial-svg" viewBox="0 0 260 176" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <style>
+                .cons-editorial-svg .cons-letter {
+                  animation: consSlide 5.2s ease-in-out infinite;
+                }
+                @keyframes consSlide {
+                  0%, 100% { transform: translateY(0px); }
+                  45%      { transform: translateY(-9px); }
+                  75%      { transform: translateY(-3px); }
+                }
+                .cons-editorial-svg .cons-plane {
+                  transform-origin: 204px 48px;
+                  animation: consFly 5.6s ease-in-out infinite;
+                }
+                @keyframes consFly {
+                  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+                  50%      { transform: translate(7px, -7px) rotate(-5deg); }
+                }
+                .cons-editorial-svg .cons-lock {
+                  transform-origin: 186px 124px;
+                  animation: consPulse 4s ease-in-out infinite;
+                }
+                @keyframes consPulse {
+                  0%, 100% { transform: scale(1); }
+                  50%      { transform: scale(1.07); }
+                }
+                @media (prefers-reduced-motion: reduce) {
+                  .cons-editorial-svg * { animation: none !important; }
+                }
+              </style>
+            </defs>
+            <rect x="2" y="2" width="256" height="172" rx="16" fill="#EAECE8" stroke="#D9DED9" stroke-width="1" />
+            <circle cx="130" cy="92" r="64" fill="#F5F6F2" />
+
+            <!-- Pesawat kertas kecil -->
+            <path d="M 164 68 Q 182 58, 194 52" fill="none" stroke="#8FA4B3" stroke-width="1.3" stroke-dasharray="3 4" stroke-linecap="round" />
+            <g class="cons-plane">
+              <polygon points="190,46 222,36 206,60 201,51" fill="#D9E8F4" stroke="#34434E" stroke-width="1.2" stroke-linejoin="round" />
+              <line x1="222" y1="36" x2="201" y2="51" stroke="#34434E" stroke-width="1.1" />
+            </g>
+
+            <!-- Bagian belakang amplop -->
+            <rect x="64" y="76" width="124" height="72" rx="8" fill="#DFD5C5" stroke="#34434E" stroke-width="1.3" />
+
+            <!-- Lembaran surat bergerak lembut -->
+            <g class="cons-letter">
+              <rect x="78" y="48" width="96" height="72" rx="6" fill="#FFFFFF" stroke="#34434E" stroke-width="1.3" />
+              <line x1="92" y1="64" x2="152" y2="64" stroke="#2E5A4C" stroke-width="2.2" stroke-linecap="round" />
+              <line x1="92" y1="76" x2="160" y2="76" stroke="#CBD2CC" stroke-width="2" stroke-linecap="round" />
+              <line x1="92" y1="87" x2="144" y2="87" stroke="#CBD2CC" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <!-- Lipatan depan amplop -->
+            <path d="M 64 80 L 126 122 L 188 80 L 188 140 A 8 8 0 0 1 180 148 L 72 148 A 8 8 0 0 1 64 140 Z" fill="#E7F0EC" stroke="#34434E" stroke-width="1.3" stroke-linejoin="round" />
+            <path d="M 66 146 L 110 112 M 186 146 L 142 112" stroke="#34434E" stroke-width="1.1" opacity="0.45" />
+
+            <!-- Lencana gembok privasi -->
+            <g class="cons-lock">
+              <circle cx="186" cy="124" r="20" fill="#2E5A4C" stroke="#FFFFFF" stroke-width="2.5" />
+              <path d="M 180 122 V 117 A 6 6 0 0 1 192 117 V 122" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linecap="round" />
+              <rect x="177" y="122" width="18" height="13" rx="3" fill="#F7F5F0" />
+              <circle cx="186" cy="128" r="1.8" fill="#2E5A4C" />
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ===== FORMULIR ===== -->
+      <section aria-labelledby="judul-form">
+        <h2 class="section-title" id="judul-form">Formulir Pengajuan</h2>
+        <p class="section-sub" id="formSubNote">Kolom bertanda <strong>*</strong> wajib diisi. Pengajuan dikirim ke Google Sheets Guru BK saat terhubung, dan salinannya disimpan di perangkat ini.</p>
+
+        <div class="consult-layout" id="consultLayout">
+        <form class="form-card" id="konsultasiForm" novalidate>
+          <div class="error-banner" id="formError" role="alert" aria-live="assertive" hidden></div>
+          <p class="hint" id="draftNote" hidden>Draf sebelumnya berhasil dimuat. Kamu bisa melanjutkan mengisinya.</p>
+
+          <div class="form-grid">
+            <div class="field" id="field-nama">
+              <label for="nama">Nama panggilan <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Alya" autocomplete="nickname" aria-describedby="err-nama">
+              <small class="error-text" id="err-nama"></small>
+            </div>
+
+            <div class="field" id="field-kelas">
+              <label for="kelas">Kelas <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="kelas" name="kelas" placeholder="Contoh: 8 B" aria-describedby="err-kelas">
+              <small class="error-text" id="err-kelas"></small>
+            </div>
+
+            <div class="field" id="field-topik">
+              <label for="topik">Topik yang ingin dibahas <span class="req" aria-hidden="true">*</span></label>
+              <select id="topik" name="topik" aria-describedby="err-topik">
+                <option value="">— Pilih topik —</option>
+                <option value="Kesehatan mental">Kesehatan mental</option>
+                <option value="Hubungan sosial">Hubungan sosial</option>
+                <option value="Belajar">Belajar</option>
+                <option value="Karier">Karier</option>
+                <option value="Bullying">Bullying</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+              <small class="error-text" id="err-topik"></small>
+            </div>
+
+            <div class="field" id="field-jenis">
+              <label for="jenis">Jenis layanan <span class="req" aria-hidden="true">*</span></label>
+              <select id="jenis" name="jenis" aria-describedby="err-jenis">
+                <option value="">— Pilih layanan —</option>
+                <option value="Konseling individu">Konseling individu</option>
+                <option value="Konseling kelompok">Konseling kelompok</option>
+                <option value="Konsultasi online">Konsultasi online</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+              <small class="error-text" id="err-jenis"></small>
+            </div>
+
+            <div class="field" id="field-tanggal">
+              <label for="tanggal">Tanggal preferensi <span class="hint">(opsional)</span></label>
+              <input type="date" id="tanggal" name="tanggal">
+            </div>
+
+            <div class="field" id="field-kontak">
+              <label for="kontak">Kontak opsional <span class="hint">(email atau No. WA)</span></label>
+              <input type="text" id="kontak" name="kontak" placeholder="Contoh: 0812xxxxxxx">
+            </div>
+
+            <div class="field full" id="field-cerita">
+              <label for="cerita">Cerita singkat <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="cerita" name="cerita" placeholder="Boleh sesederhana: akhir akhir ini aku sering merasa capek dan susah fokus..." aria-describedby="hint-cerita err-cerita"></textarea>
+              <small class="hint" id="hint-cerita">Minimal 20 karakter. Tidak perlu detail yang membuatmu tidak nyaman.</small>
+              <small class="error-text" id="err-cerita"></small>
+            </div>
+
+            <div class="field full check-field" id="field-setuju">
+              <input type="checkbox" id="setuju" name="setuju" aria-describedby="err-setuju">
+              <div>
+                <label for="setuju" id="setujuLabel">Saya setuju data pengajuan ini dikirim ke formulir/Google Sheets Guru BK (saat terhubung) dan salinannya disimpan di perangkat ini. <span class="req" aria-hidden="true">*</span></label>
+                <small class="error-text" id="err-setuju"></small>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">Kirim Pengajuan →</button>
+            <button type="button" class="btn btn-soft" id="draftBtn">Simpan Draf</button>
+          </div>
+
+          <p class="form-disclaimer" id="formDisclaimer"><strong>Catatan:</strong> Saat URL Google Sheets sudah dikonfigurasi, pengajuan akan dikirim ke spreadsheet Guru BK dan salinan riwayat disimpan di browser perangkatmu. Jika keadaan mendesak atau membahayakan, segera hubungi orang tua, guru BK, atau layanan kesehatan.</p>
+        </form>
+
+        <aside class="consult-aside" aria-label="Informasi sebelum mengirim">
+          <div class="aside-card">
+            <h3>Sebelum mengirim</h3>
+            <ul class="aside-list">
+              <li>
+                <span class="aside-icon" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+                <div><strong>Terkirim aman &amp; tersimpan lokal</strong><p>Pengajuan diteruskan ke Google Sheets Guru BK saat terhubung, dan salinan tiket tetap tercatat di perangkatmu.</p></div>
+              </li>
+              <li>
+                <span class="aside-icon" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+                <div><strong>Cerita sesukamu</strong><p>Cukup tulis yang nyaman dibagikan. Kamu bisa berhenti kapan saja.</p></div>
+              </li>
+              <li>
+                <span class="aside-icon" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+                <div><strong>Bukan antrean resmi</strong><p>Tiket yang muncul hanya simulasi. Untuk sesi nyata, temui Guru BK di sekolah.</p></div>
+              </li>
+            </ul>
+          </div>
+          <div class="aside-card aside-card-emergency">
+            <h3>Butuh bantuan segera?</h3>
+            <p>Jika kamu merasa tidak aman atau dalam bahaya, hubungi orang dewasa terpercaya, Guru BK, atau layanan darurat <strong>112</strong>.</p>
+          </div>
+        </aside>
+        </div>
+
+        <!-- ===== HASIL ===== -->
+        <div class="success-box" id="successBox" role="status" aria-live="polite" hidden>
+          <div class="success-visual" aria-hidden="true">
+            <svg class="cons-success-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <style>
+                  .cons-success-svg .cs-ring {
+                    transform-origin: 60px 60px;
+                    animation: csPop 3.6s ease-in-out infinite;
+                  }
+                  @keyframes csPop {
+                    0%, 100% { transform: scale(1); }
+                    50%      { transform: scale(1.05); }
+                  }
+                  .cons-success-svg .cs-check {
+                    stroke-dasharray: 56;
+                    stroke-dashoffset: 56;
+                    animation: csDraw 1.2s ease-out forwards;
+                  }
+                  @keyframes csDraw {
+                    to { stroke-dashoffset: 0; }
+                  }
+                  .cons-success-svg .cs-star {
+                    animation: csSpark 2.8s ease-in-out infinite;
+                  }
+                  .cons-success-svg .cs-star-2 {
+                    animation: csSpark 2.8s ease-in-out infinite 1.2s;
+                  }
+                  @keyframes csSpark {
+                    0%, 100% { opacity: 0.35; transform: scale(0.85); }
+                    50%      { opacity: 1; transform: scale(1.18); }
+                  }
+                  @media (prefers-reduced-motion: reduce) {
+                    .cons-success-svg * { animation: none !important; }
+                    .cons-success-svg .cs-check { stroke-dashoffset: 0; }
+                  }
+                </style>
+              </defs>
+              <circle class="cs-ring" cx="60" cy="60" r="46" fill="#E7F0EC" />
+              <circle cx="60" cy="60" r="34" fill="#2E5A4C" />
+              <path class="cs-check" d="M 45 61 L 55 71 L 76 49" fill="none" stroke="#F7F5F0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+              <path class="cs-star" style="transform-origin: 96px 26px;" d="M 96 19 L 97.8 24.2 L 103 26 L 97.8 27.8 L 96 33 L 94.2 27.8 L 89 26 L 94.2 24.2 Z" fill="#C99A7E" />
+              <circle class="cs-star-2" style="transform-origin: 22px 34px;" cx="22" cy="34" r="3.2" fill="#6F8F84" />
+              <circle class="cs-star" style="transform-origin: 98px 90px;" cx="98" cy="90" r="2.8" fill="#9EC0D9" />
+            </svg>
+          </div>
+          <h2>Pengajuan tercatat</h2>
+          <p id="successNote">Terima kasih sudah berani bercerita. Berikut nomor tiket pengajuanmu:</p>
+          <div class="success-ticket" id="successTicket">TB-00000000-0000</div>
+          <div class="success-sync-badge" id="successSyncBadge" hidden></div>
+          <p class="success-error-detail" id="successErrorDetail" hidden></p>
+          <div class="success-summary" id="successSummary"></div>
+          <p id="successFooterNote">Simpan nomor tiket ini sebagai referensi. Untuk kondisi mendesak atau konsultasi langsung, temui Guru BK di sekolah.</p>
+          <div class="success-actions">
+            <button type="button" class="btn btn-primary" id="againBtn">Ajukan Lagi</button>
+            <button type="button" class="btn-clear-data" id="clearDemoData">Hapus riwayat di perangkat ini</button>
+          </div>
+        </div>
+
+        <!-- ===== RIWAYAT TIKET ===== -->
+        <div class="ticket-history" id="ticketHistoryBox" hidden>
+          <div class="ticket-history-head">
+            <div>
+              <h3>Riwayat Tiket di Perangkat Ini</h3>
+              <p class="hint">Salinan tiket tersimpan di browser perangkatmu beserta status pengirimannya.</p>
+            </div>
+            <button type="button" class="btn-clear-data" id="clearHistoryBtn">Hapus semua riwayat lokal</button>
+          </div>
+          <div class="ticket-history-list" id="ticketHistoryList"></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>“ Kamu nggak sendiri, selalu ada TemanBicara. ”</p>
+    <nav class="footer-nav" aria-label="Tautan footer">
+      <a href="index.html">Beranda</a>
+      <a href="refleksi.html">Refleksi</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="konsultasi.html">Konsultasi</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="login.html">Profil</a>
+    </nav>
+    <p class="footer-note">Demo edukasi · Bukan pengganti layanan profesional · Data tersimpan di perangkatmu.</p>
+    <small>© 2026 TemanBicara · Ruang aman untuk belajar, berbagi, dan tumbuh bersama.</small>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="Animasi.js"></script>
+  <script src="js/konsultasi-config.js?v=4"></script>
+  <script>
+  (function () {
+    'use strict';
+
+    const form = document.getElementById('konsultasiForm');
+    if (!form) return;
+
+    const consultLayout = document.getElementById('consultLayout');
+    const errorBox = document.getElementById('formError');
+    const successBox = document.getElementById('successBox');
+    const successTicket = document.getElementById('successTicket');
+    const successSyncBadge = document.getElementById('successSyncBadge');
+    const successErrorDetail = document.getElementById('successErrorDetail');
+    const successSummary = document.getElementById('successSummary');
+    const successNote = document.getElementById('successNote');
+    const submitBtn = document.getElementById('submitBtn');
+    const draftNote = document.getElementById('draftNote');
+    const ticketHistoryBox = document.getElementById('ticketHistoryBox');
+    const ticketHistoryList = document.getElementById('ticketHistoryList');
+    const toast = document.getElementById('toast');
+
+    const cfg = window.TEMANBICARA_CONFIG || {};
+    const GOOGLE_SHEETS_URL = typeof cfg.GOOGLE_SHEETS_URL === 'string' ? cfg.GOOGLE_SHEETS_URL.trim() : '';
+    const SUBMIT_TIMEOUT_MS = Number(cfg.SUBMIT_TIMEOUT_MS) > 0 ? Number(cfg.SUBMIT_TIMEOUT_MS) : 12000;
+    let isSubmitting = false;
+
+    const fieldIds = ['nama', 'kelas', 'topik', 'jenis', 'tanggal', 'cerita', 'kontak', 'setuju'];
+    const requiredIds = ['nama', 'kelas', 'topik', 'jenis', 'cerita', 'setuju'];
+
+    function nilai(id) {
+      const el = document.getElementById(id);
+      return el ? String(el.value || '').trim() : '';
+    }
+
+    let toastTimer = null;
+    function showToast(pesan) {
+      if (!toast) return;
+      toast.textContent = pesan;
+      toast.classList.add('show');
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(function () { toast.classList.remove('show'); }, 2600);
+    }
+
+    function setError(id, pesan) {
+      const input = document.getElementById(id);
+      const wrap = document.getElementById('field-' + id);
+      const out = document.getElementById('err-' + id);
+      if (out) out.textContent = pesan || '';
+      if (wrap) wrap.classList.toggle('has-error', Boolean(pesan));
+      if (input) input.setAttribute('aria-invalid', pesan ? 'true' : 'false');
+    }
+
+    function validate(id) {
+      let pesan = '';
+      if (id === 'setuju') {
+        const cb = document.getElementById('setuju');
+        pesan = cb && cb.checked ? '' : 'Kamu perlu mencentang persetujuan pengiriman data terlebih dahulu.';
+      } else if (id === 'nama' || id === 'kelas') {
+        pesan = nilai(id) ? '' : 'Kolom ini wajib diisi.';
+      } else if (id === 'topik' || id === 'jenis') {
+        pesan = nilai(id) ? '' : 'Silakan pilih salah satu pilihan.';
+      } else if (id === 'cerita') {
+        pesan = nilai(id).length >= 20 ? '' : 'Cerita singkat minimal 20 karakter.';
+      }
+      setError(id, pesan);
+      return pesan;
+    }
+
+    function kumpulkanData() {
+      const data = {};
+      fieldIds.forEach(function (id) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        data[id] = el.type === 'checkbox' ? Boolean(el.checked) : nilai(id);
+      });
+      return data;
+    }
+
+    function buatTiket() {
+      const now = new Date();
+      const tanggal = String(now.getFullYear()) +
+        String(now.getMonth() + 1).padStart(2, '0') +
+        String(now.getDate()).padStart(2, '0');
+      const acak = String(Math.floor(Math.random() * 10000)).padStart(4, '0');
+      return 'TB-' + tanggal + '-' + acak;
+    }
+
+    async function kirimKeGoogleSheets(record) {
+      if (!GOOGLE_SHEETS_URL) {
+        return { ok: false, status: 'unconfigured', message: '' };
+      }
+      const payload = JSON.stringify(record);
+      const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timer = controller ? window.setTimeout(function () { controller.abort(); }, SUBMIT_TIMEOUT_MS) : null;
+      try {
+        const res = await fetch(GOOGLE_SHEETS_URL, {
+          method: 'POST',
+          mode: 'cors',
+          credentials: 'omit',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: payload,
+          redirect: 'follow',
+          signal: controller ? controller.signal : undefined
+        });
+        if (!res.ok) {
+          return { ok: false, status: 'failed', message: 'HTTP ' + res.status };
+        }
+        try {
+          const json = await res.json();
+          if (json && json.status === 'error') {
+            return { ok: false, status: 'failed', message: json.message || 'Apps Script mengembalikan error.' };
+          }
+        } catch (parseErr) {
+          // Respons 200 tanpa JSON valid tetap dianggap diterima oleh Web App.
+        }
+        return { ok: true, status: 'synced', message: '' };
+      } catch (err) {
+        if (err && err.name === 'AbortError') {
+          return { ok: false, status: 'offline', message: 'Waktu tunggu habis (timeout).' };
+        }
+        // Fallback no-cors saat browser/ekstensi di localhost memblokir pembacaan redirect Google Apps Script.
+        if (typeof navigator === 'undefined' || navigator.onLine !== false) {
+          try {
+            await fetch(GOOGLE_SHEETS_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              credentials: 'omit',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: payload,
+              redirect: 'follow'
+            });
+            return { ok: true, status: 'synced', message: '' };
+          } catch (fallbackErr) {
+            const fMsg = fallbackErr && fallbackErr.message ? fallbackErr.message : 'Koneksi terputus.';
+            return { ok: false, status: 'offline', message: fMsg };
+          }
+        }
+        const msg = err && err.message ? err.message : 'Koneksi terputus atau diblokir browser.';
+        return { ok: false, status: 'offline', message: msg };
+      } finally {
+        if (timer) window.clearTimeout(timer);
+      }
+    }
+
+    function labelStatusSync(syncStatus) {
+      if (syncStatus === 'synced') return 'Terkirim ke Google Sheets';
+      if (syncStatus === 'unconfigured') return 'Tersimpan lokal (Google Sheets belum disambungkan)';
+      return 'Tersimpan lokal (belum terkirim ke Google Sheets)';
+    }
+
+    function tampilkanHasil(data, tiket, tersimpan, syncStatus, errorDetail) {
+      if (successTicket) successTicket.textContent = tiket;
+      if (successSyncBadge) {
+        successSyncBadge.hidden = false;
+        successSyncBadge.className = 'success-sync-badge ' +
+          (syncStatus === 'synced' ? 'ticket-status-synced' : 'ticket-status-pending');
+        successSyncBadge.textContent = labelStatusSync(syncStatus);
+      }
+      if (successErrorDetail) {
+        if (syncStatus !== 'synced' && errorDetail) {
+          successErrorDetail.textContent = 'Detail: ' + errorDetail;
+          successErrorDetail.hidden = false;
+        } else {
+          successErrorDetail.textContent = '';
+          successErrorDetail.hidden = true;
+        }
+      }
+      if (successNote) {
+        if (syncStatus === 'synced') {
+          successNote.textContent = 'Terima kasih sudah berani bercerita. Pengajuanmu sudah terkirim ke Google Sheets Guru BK dengan nomor tiket:';
+        } else if (syncStatus === 'unconfigured') {
+          successNote.textContent = tersimpan
+            ? 'Terima kasih sudah berani bercerita. Pengajuan tersimpan di perangkat ini (URL Google Sheets belum diisi di js/konsultasi-config.js):'
+            : 'Terima kasih sudah berani bercerita. URL Google Sheets belum diisi dan penyimpanan browser tidak tersedia:';
+        } else {
+          successNote.textContent = tersimpan
+            ? 'Pengajuan belum dapat dikirim ke Google Sheets (cek koneksi internet), namun sudah aman tersimpan di perangkatmu. Kamu bisa klik "Kirim Ulang" di riwayat tiket:'
+            : 'Pengajuan gagal dikirim ke Google Sheets dan penyimpanan browser tidak tersedia. Silakan coba lagi beberapa saat:';
+        }
+      }
+      if (successSummary) {
+        successSummary.textContent = '';
+        const pasangan = [
+          ['Nama panggilan', data.nama],
+          ['Kelas', data.kelas],
+          ['Topik', data.topik],
+          ['Jenis layanan', data.jenis],
+          ['Tanggal preferensi', data.tanggal || 'Tidak ditentukan'],
+          ['Cerita singkat', data.cerita],
+          ['Kontak opsional', data.kontak || 'Tidak diisi']
+        ];
+        pasangan.forEach(function (item) {
+          const p = document.createElement('p');
+          const tebal = document.createElement('strong');
+          tebal.textContent = item[0] + ': ';
+          p.appendChild(tebal);
+          p.appendChild(document.createTextNode(item[1]));
+          successSummary.appendChild(p);
+        });
+      }
+      if (consultLayout) consultLayout.hidden = true;
+      else form.hidden = true;
+      if (successBox) {
+        successBox.hidden = false;
+        successBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      renderTicketHistory();
+    }
+
+    function prefillFromProfile() {
+      try {
+        const mentah = localStorage.getItem('tb_user');
+        if (!mentah) return;
+        const user = JSON.parse(mentah);
+        const namaEl = document.getElementById('nama');
+        const kelasEl = document.getElementById('kelas');
+        if (user && user.nama && namaEl && !namaEl.value.trim()) namaEl.value = user.nama;
+        if (user && user.kelas && kelasEl && !kelasEl.value.trim()) kelasEl.value = user.kelas;
+      } catch (e) {}
+    }
+
+    function renderTicketHistory() {
+      if (!ticketHistoryBox || !ticketHistoryList) return;
+      let daftar = [];
+      try {
+        const parsed = JSON.parse(localStorage.getItem('tb_konsultasi') || '[]');
+        if (Array.isArray(parsed)) daftar = parsed;
+      } catch (e) {}
+
+      ticketHistoryList.textContent = '';
+      if (!daftar.length) {
+        ticketHistoryBox.hidden = true;
+        return;
+      }
+
+      daftar.slice().reverse().forEach(function (item) {
+        const card = document.createElement('div');
+        card.className = 'ticket-history-item';
+
+        const top = document.createElement('div');
+        top.className = 'ticket-history-top';
+
+        const code = document.createElement('strong');
+        code.textContent = item.tiket || 'TB-DEMO';
+        top.appendChild(code);
+
+        const meta = document.createElement('span');
+        meta.textContent = [item.topik, item.jenis].filter(Boolean).join(' • ');
+        top.appendChild(meta);
+
+        card.appendChild(top);
+
+        const statusRow = document.createElement('div');
+        statusRow.className = 'ticket-history-status';
+
+        const badge = document.createElement('span');
+        const syncState = item.syncStatus || 'unconfigured';
+        badge.className = 'ticket-status-pill ' +
+          (syncState === 'synced' ? 'ticket-status-synced' : 'ticket-status-pending');
+        badge.textContent = labelStatusSync(syncState);
+        statusRow.appendChild(badge);
+
+        if (GOOGLE_SHEETS_URL && syncState !== 'synced') {
+          const retryBtn = document.createElement('button');
+          retryBtn.type = 'button';
+          retryBtn.className = 'ticket-retry-btn';
+          retryBtn.textContent = 'Kirim Ulang';
+          retryBtn.addEventListener('click', async function () {
+            retryBtn.disabled = true;
+            retryBtn.textContent = 'Mengirim…';
+            const result = await kirimKeGoogleSheets(item);
+            if (result.ok) {
+              try {
+                const list = JSON.parse(localStorage.getItem('tb_konsultasi') || '[]');
+                if (Array.isArray(list)) {
+                  const target = list.find(function (x) { return x.tiket === item.tiket; });
+                  if (target) target.syncStatus = 'synced';
+                  localStorage.setItem('tb_konsultasi', JSON.stringify(list));
+                }
+              } catch (e) {}
+              showToast('Tiket ' + item.tiket + ' berhasil dikirim ke Google Sheets.');
+              renderTicketHistory();
+            } else {
+              retryBtn.disabled = false;
+              retryBtn.textContent = 'Kirim Ulang';
+              showToast('Gagal mengirim: ' + (result.message || 'periksa koneksi atau URL Google Sheets.'));
+            }
+          });
+          statusRow.appendChild(retryBtn);
+        }
+        card.appendChild(statusRow);
+
+        if (item.cerita) {
+          const p = document.createElement('p');
+          p.textContent = item.cerita.length > 140 ? item.cerita.slice(0, 140) + '…' : item.cerita;
+          card.appendChild(p);
+        }
+
+        ticketHistoryList.appendChild(card);
+      });
+      ticketHistoryBox.hidden = false;
+    }
+
+    // ===== ISI OTOMATIS DARI DRAF (jika ada) =====
+    try {
+      const drafMentah = localStorage.getItem('tb_konsultasi_draft');
+      if (drafMentah) {
+        const draf = JSON.parse(drafMentah);
+        if (draf && typeof draf === 'object') {
+          fieldIds.forEach(function (id) {
+            const el = document.getElementById(id);
+            if (!el || typeof draf[id] === 'undefined') return;
+            if (el.type === 'checkbox') el.checked = Boolean(draf[id]);
+            else el.value = String(draf[id]);
+          });
+          if (draftNote) draftNote.hidden = false;
+        }
+      }
+    } catch (e) {
+      // localStorage bisa diblokir; formulir tetap bisa dipakai.
+    }
+
+    // ===== ISI NAMA & KELAS DARI PROFIL (jika sudah disimpan) =====
+    prefillFromProfile();
+    renderTicketHistory();
+
+    // ===== VALIDASI LANGSUNG SAAT DIISI =====
+    requiredIds.forEach(function (id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const evt = el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input';
+      el.addEventListener(evt, function () {
+        const wrap = document.getElementById('field-' + id);
+        if (wrap && wrap.classList.contains('has-error')) validate(id);
+      });
+    });
+
+    // ===== SIMPAN DRAF =====
+    const draftBtn = document.getElementById('draftBtn');
+    if (draftBtn) {
+      draftBtn.addEventListener('click', function () {
+        const draf = kumpulkanData();
+        draf.updatedAt = new Date().toISOString();
+        try {
+          localStorage.setItem('tb_konsultasi_draft', JSON.stringify(draf));
+          showToast('Draf tersimpan di browser ini.');
+        } catch (e) {
+          showToast('Draf tidak bisa disimpan di browser ini.');
+        }
+      });
+    }
+
+    // ===== KIRIM PENGAJUAN =====
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      if (isSubmitting) return;
+
+      const daftarError = [];
+      let pertama = null;
+      requiredIds.forEach(function (id) {
+        const pesan = validate(id);
+        if (pesan) {
+          daftarError.push(pesan);
+          if (!pertama) pertama = document.getElementById(id);
+        }
+      });
+
+      if (pertama) {
+        if (errorBox) {
+          errorBox.textContent = daftarError[0] +
+            (daftarError.length > 1 ? ' (' + daftarError.length + ' kolom perlu diperiksa)' : '');
+          errorBox.hidden = false;
+        }
+        pertama.focus();
+        return;
+      }
+
+      if (errorBox) errorBox.hidden = true;
+      isSubmitting = true;
+      const defaultSubmitText = submitBtn ? submitBtn.textContent : 'Kirim Pengajuan →';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = GOOGLE_SHEETS_URL ? 'Mengirim pengajuan…' : 'Menyimpan…';
+      }
+
+      const data = kumpulkanData();
+      const tiket = buatTiket();
+      const record = Object.assign({}, data, {
+        tiket: tiket,
+        createdAt: new Date().toISOString()
+      });
+
+      const sheetResult = await kirimKeGoogleSheets(record);
+      record.syncStatus = sheetResult.status;
+
+      let tersimpan = false;
+      try {
+        let daftar = JSON.parse(localStorage.getItem('tb_konsultasi') || '[]');
+        if (!Array.isArray(daftar)) daftar = [];
+        daftar.push(record);
+        localStorage.setItem('tb_konsultasi', JSON.stringify(daftar));
+        tersimpan = true;
+        try { localStorage.removeItem('tb_konsultasi_draft'); } catch (e2) {}
+      } catch (e) {
+        tersimpan = false;
+      }
+
+      isSubmitting = false;
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = defaultSubmitText;
+      }
+
+      tampilkanHasil(data, tiket, tersimpan, sheetResult.status, sheetResult.message || '');
+    });
+
+    // ===== AJUKAN LAGI =====
+    const againBtn = document.getElementById('againBtn');
+    if (againBtn) {
+      againBtn.addEventListener('click', function () {
+        form.reset();
+        prefillFromProfile();
+        fieldIds.forEach(function (id) { setError(id, ''); });
+        if (errorBox) errorBox.hidden = true;
+        if (draftNote) draftNote.hidden = true;
+        if (successBox) successBox.hidden = true;
+        if (consultLayout) consultLayout.hidden = false;
+        form.hidden = false;
+        form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+
+    // ===== HAPUS DATA DEMO =====
+    function hapusSemuaDemo() {
+      if (!window.confirm('Hapus semua data pengajuan demo dan draf dari perangkat ini? Tindakan ini tidak dapat dibatalkan.')) return;
+      try {
+        localStorage.removeItem('tb_konsultasi');
+        localStorage.removeItem('tb_konsultasi_draft');
+      } catch (e) {}
+      form.reset();
+      prefillFromProfile();
+      fieldIds.forEach(function (id) { setError(id, ''); });
+      if (errorBox) errorBox.hidden = true;
+      if (draftNote) draftNote.hidden = true;
+      if (successBox) successBox.hidden = true;
+      if (consultLayout) consultLayout.hidden = false;
+      form.hidden = false;
+      renderTicketHistory();
+      showToast('Data demo sudah dihapus dari perangkat ini.');
+    }
+
+    const clearDemoBtn = document.getElementById('clearDemoData');
+    if (clearDemoBtn) clearDemoBtn.addEventListener('click', hapusSemuaDemo);
+    const clearHistoryBtn = document.getElementById('clearHistoryBtn');
+    if (clearHistoryBtn) clearHistoryBtn.addEventListener('click', hapusSemuaDemo);
+  })();
+  </script>
+</body>
+</html>

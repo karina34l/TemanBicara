@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e5a4c">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Ikuti kuis refleksi diri TemanBicara untuk mengenal kondisi emosi, belajar, dan hubungan sosialmu.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232e5a4c'/%3E%3Cpath d='M9 14.5C9 11.46 12.13 9 16 9s7 2.46 7 5.5S19.87 20 16 20c-.86 0-1.69-.12-2.45-.35L9.5 22l.95-3.22C9.54 17.64 9 16.14 9 14.5Z' fill='none' stroke='%23f7f5f0' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <title>Kuis Refleksi Diri – TemanBicara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="Quiz.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+        <span class="brand-text">
+          <strong>TemanBicara</strong>
+          <small>Bersama Mengatasi Masalah</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="../index.html">Beranda</a>
+        <a href="../refleksi.html">Refleksi</a>
+        <a href="../edukasi.html">Edukasi</a>
+        <a href="../layanan.html">Layanan</a>
+        <a href="../konsultasi.html">Konsultasi</a>
+        <a href="../tentang.html">Tentang Kami</a>
+        <a href="../login.html" class="btn btn-primary nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="quiz-page">
+    <div class="container quiz-wrap">
+
+      <div class="quiz-top">
+        <a href="../index.html" class="back-link">← Kembali ke Beranda</a>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Beranda</a> <span>›</span> <strong>Kuis Refleksi Diri</strong>
+        </nav>
+      </div>
+
+      <section class="quiz-card">
+        <!-- ===== BAGIAN FORMULIR KUIS ===== -->
+        <div id="quizFormSection">
+          <header class="quiz-header quiz-header-split">
+            <div class="quiz-header-copy">
+              <span class="quiz-badge">Cek Kondisi &amp; Refleksi Diri</span>
+              <h1>Kuis Refleksi Diri TemanBicara</h1>
+              <p>Jawab 8 pertanyaan singkat ini dengan jujur sesuai keadaanmu seminggu terakhir. Tidak ada jawaban benar atau salah—ini ruang aman untuk mengenal dirimu sendiri.</p>
+            </div>
+            <div class="quiz-header-art" aria-hidden="true">
+              <svg class="qz-compass-svg" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <style>
+                    .qz-compass-svg .qz-needle {
+                      transform-origin: 70px 70px;
+                      animation: qzSwing 5.2s ease-in-out infinite;
+                    }
+                    @keyframes qzSwing {
+                      0%, 100% { transform: rotate(-18deg); }
+                      45%      { transform: rotate(22deg); }
+                      72%      { transform: rotate(-6deg); }
+                    }
+                    .qz-compass-svg .qz-ring {
+                      transform-origin: 70px 70px;
+                      animation: qzBreathe 6s ease-in-out infinite;
+                    }
+                    @keyframes qzBreathe {
+                      0%, 100% { transform: scale(0.97); opacity: 0.7; }
+                      50%      { transform: scale(1.03); opacity: 1; }
+                    }
+                    @media (prefers-reduced-motion: reduce) {
+                      .qz-compass-svg * { animation: none !important; }
+                    }
+                  </style>
+                </defs>
+                <circle class="qz-ring" cx="70" cy="70" r="60" fill="#E7F0EC" />
+                <circle cx="70" cy="70" r="46" fill="#FFFFFF" stroke="#34434E" stroke-width="1.5" />
+                <circle cx="70" cy="70" r="38" fill="none" stroke="#CBD2CC" stroke-width="1.2" stroke-dasharray="3 4" />
+                <line x1="70" y1="28" x2="70" y2="34" stroke="#2E5A4C" stroke-width="1.8" stroke-linecap="round" />
+                <line x1="70" y1="106" x2="70" y2="112" stroke="#2E5A4C" stroke-width="1.8" stroke-linecap="round" />
+                <line x1="28" y1="70" x2="34" y2="70" stroke="#2E5A4C" stroke-width="1.8" stroke-linecap="round" />
+                <line x1="106" y1="70" x2="112" y2="70" stroke="#2E5A4C" stroke-width="1.8" stroke-linecap="round" />
+                <g class="qz-needle">
+                  <polygon points="70,38 77,70 70,64 63,70" fill="#2E5A4C" stroke="#34434E" stroke-width="1" stroke-linejoin="round" />
+                  <polygon points="70,102 77,70 70,76 63,70" fill="#DFD5C5" stroke="#34434E" stroke-width="1" stroke-linejoin="round" />
+                  <circle cx="70" cy="70" r="4" fill="#C99A7E" stroke="#34434E" stroke-width="1.1" />
+                </g>
+              </svg>
+            </div>
+          </header>
+
+          <div class="progress-wrap">
+            <div class="progress-info">
+              <span id="progressText">Terjawab: 0 dari 8 pertanyaan</span>
+              <span id="progressPercent">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <div class="identity-box">
+            <label for="userName">Nama Panggilan / Kelas (Opsional)</label>
+            <input type="text" id="userName" placeholder="Contoh: Ina / XI IPA 2 (boleh dikosongkan)">
+          </div>
+
+          <form id="reflectionForm" novalidate>
+            <div class="question-list" id="questionContainer"></div>
+
+            <div class="quiz-actions">
+              <div class="error-banner" id="errorBanner" role="alert" aria-live="assertive" hidden>
+                 Masih ada pertanyaan yang belum dijawab. Yuk lengkapi dulu bagian yang ditandai merah!
+              </div>
+              <button type="submit" class="btn-submit-quiz">Kirim &amp; Lihat Hasil Refleksi</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- ===== BAGIAN HASIL & RINGKASAN JAWABAN ===== -->
+        <div id="quizResultSection" class="result-box" role="region" aria-label="Hasil kuis refleksi" tabindex="-1" hidden>
+          <div class="result-hero">
+            <div class="result-visual" aria-hidden="true">
+              <svg class="qz-res-svg" viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <style>
+                    .qz-res-svg .qr-halo { transform-origin: 55px 55px; animation: qrPulse 4s ease-in-out infinite; }
+                    @keyframes qrPulse { 0%, 100% { transform: scale(0.95); opacity: 0.65; } 50% { transform: scale(1.06); opacity: 1; } }
+                    .qz-res-svg .qr-star { transform-origin: 55px 55px; animation: qrFloat 4.2s ease-in-out infinite; }
+                    @keyframes qrFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+                    @media (prefers-reduced-motion: reduce) { .qz-res-svg * { animation: none !important; } }
+                  </style>
+                </defs>
+                <circle class="qr-halo" cx="55" cy="55" r="46" fill="#E7F0EC" />
+                <circle cx="55" cy="55" r="34" fill="#FFFFFF" stroke="#2E5A4C" stroke-width="1.5" />
+                <g class="qr-star">
+                  <polygon points="55,31 61.5,45.5 77,47.2 65.2,57.8 68.5,73 55,65.2 41.5,73 44.8,57.8 33,47.2 48.5,45.5" fill="#EFE3B8" stroke="#34434E" stroke-width="1.4" stroke-linejoin="round" />
+                </g>
+              </svg>
+            </div>
+            <span class="result-emoji" id="resEmoji" hidden></span>
+            <span class="result-status">Kuis Refleksi Selesai</span>
+            <h2 id="resTitle">Judul Hasil</h2>
+            <p id="resDesc">Deskripsi refleksi diri.</p>
+            <div class="result-meta" id="resMeta"></div>
+          </div>
+
+          <div class="advice-card">
+            <strong>Rekomendasi Langkah dari Konselor BK:</strong>
+            <p id="resAdvice"></p>
+          </div>
+
+          <div class="recommend-section" id="recommendSection" hidden>
+            <h3>Materi Pilihan Sesuai Hasilmu</h3>
+            <div class="recommend-grid" id="recommendList"></div>
+          </div>
+
+          <div class="quiz-disclaimer">
+            <strong>Catatan penting</strong>
+            <p>Hasil ini adalah refleksi awal, bukan diagnosis medis. Data kuis hanya tersimpan di perangkatmu dan tidak otomatis terkirim ke Guru BK. Jika kamu merasa tidak aman atau dalam bahaya, segera hubungi orang dewasa terpercaya atau layanan darurat (112).</p>
+          </div>
+
+          <div class="review-section">
+            <h3>Ringkasan Jawaban yang Kamu Isi:</h3>
+            <div class="review-list" id="reviewList"></div>
+          </div>
+
+          <div class="result-btns">
+            <a href="../index.html?kuis=selesai" class="btn-home">Simpan &amp; Kembali ke Beranda</a>
+            <button type="button" class="btn-retake" id="btnRetake">Isi Ulang Kuis</button>
+          </div>
+          <button type="button" class="btn-clear-data" id="btnClearQuiz">Hapus data kuis dari perangkat ini</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>“ Kamu nggak sendiri, selalu ada TemanBicara. ”</p>
+    <nav class="footer-nav" aria-label="Tautan footer">
+      <a href="../index.html">Beranda</a>
+      <a href="../refleksi.html">Refleksi</a>
+      <a href="../edukasi.html">Edukasi</a>
+      <a href="../layanan.html">Layanan</a>
+      <a href="../konsultasi.html">Konsultasi</a>
+      <a href="../tentang.html">Tentang Kami</a>
+      <a href="../login.html">Profil</a>
+    </nav>
+    <p class="footer-note">Demo edukasi · Bukan pengganti layanan profesional · Data tersimpan di perangkatmu.</p>
+    <small>© 2026 TemanBicara · Ruang aman untuk belajar, berbagi, dan tumbuh bersama.</small>
+  </footer>
+
+  <script>
+  (function() {
+    const QUESTIONS = [
+      {
+        id: 'q1',
+        cat: 'Kesehatan Mental & Emosi',
+        text: '1. Bagaimana perasaan dan suasana hatimu dalam menjalani aktivitas seminggu terakhir?',
+        options: [
+          { score: 4, text: 'Tenang, bersemangat, dan mampu menikmati hari dengan baik.' },
+          { score: 3, text: 'Cukup stabil, sesekali lelah tapi masih bisa dikendalikan.' },
+          { score: 2, text: 'Sering merasa cemas, mudah tersinggung, atau kepikiran banyak hal.' },
+          { score: 1, text: 'Terasa sangat tertekan, lelah secara emosional, dan butuh tempat cerita.' }
+        ]
+      },
+      {
+        id: 'q2',
+        cat: 'Manajemen Stres',
+        text: '2. Saat tugas atau masalah datang bersamaan, apa yang biasanya kamu lakukan?',
+        options: [
+          { score: 4, text: 'Tarik napas sejenak, susun prioritas, lalu kerjakan satu per satu.' },
+          { score: 3, text: 'Sempat panik sebentar, tapi akhirnya tetap berusaha menyelesaikannya.' },
+          { score: 2, text: 'Cenderung menunda dan memilih mengalihkan perhatian ke HP/hiburan.' },
+          { score: 1, text: 'Merasa kewalahan sampai sulit tidur atau kehilangan motivasi.' }
+        ]
+      },
+      {
+        id: 'q3',
+        cat: 'Hubungan Sosial',
+        text: '3. Bagaimana rasanya berada di lingkungan pertemananmu saat ini?',
+        options: [
+          { score: 4, text: 'Nyaman, saling mendukung, dan saya bisa menjadi diri sendiri.' },
+          { score: 3, text: 'Baik-baik saja, meski belum terlalu dekat untuk cerita hal pribadi.' },
+          { score: 2, text: 'Kadang merasa sungkan menolak ajakan atau takut dikucilkan.' },
+          { score: 1, text: 'Sering merasa direndahkan, terkuras energinya, atau sendirian.' }
+        ]
+      },
+      {
+        id: 'q4',
+        cat: 'Kepercayaan Diri',
+        text: '4. Ketika kamu melakukan kesalahan atau mendapat nilai yang kurang memuaskan, bagaimana sikapmu pada diri sendiri?',
+        options: [
+          { score: 4, text: 'Menerima sebagai bagian dari belajar dan mencari cara memperbaikinya.' },
+          { score: 3, text: 'Kecewa sebentar, lalu mencoba bangkit lagi keesokan harinya.' },
+          { score: 2, text: 'Sering membandingkan diri dengan teman lain yang terlihat lebih hebat.' },
+          { score: 1, text: 'Menyalahkan diri terus-menerus dan merasa tidak mampu.' }
+        ]
+      },
+      {
+        id: 'q5',
+        cat: 'Fokus & Kebiasaan Belajar',
+        text: '5. Bagaimana pola pengaturan waktu belajar dan istirahatmu akhir-akhir ini?',
+        options: [
+          { score: 4, text: 'Terjadwal rapi dengan jeda istirahat yang cukup dan minim distraksi.' },
+          { score: 3, text: 'Lumayan teratur, meski sesekali masih tergoda membuka notifikasi HP.' },
+          { score: 2, text: 'Lebih sering belajar mendadak saat mendekati deadline atau ujian.' },
+          { score: 1, text: 'Sulit berkonsentrasi dan merasa jam istirahat berantakan.' }
+        ]
+      },
+      {
+        id: 'q6',
+        cat: 'Arah Diri & Masa Depan',
+        text: '6. Sejauh mana kamu mengenali minat, kekuatan, dan rencana setelah lulus nanti?',
+        options: [
+          { score: 4, text: 'Sudah punya gambaran jelas dan mulai melatih keterampilan yang sesuai.' },
+          { score: 3, text: 'Punya beberapa pilihan minat, tinggal memantapkan langkahnya.' },
+          { score: 2, text: 'Masih sering ragu dan takut salah mengambil keputusan jurusan/karier.' },
+          { score: 1, text: 'Sama sekali belum tahu potensi diri dan bingung harus mulai dari mana.' }
+        ]
+      },
+      {
+        id: 'q7',
+        cat: 'Keamanan & Batasan Diri',
+        text: '7. Apakah kamu berani menyampaikan pendapat atau berkata "tidak" saat ada hal yang membuatmu tidak nyaman?',
+        options: [
+          { score: 4, text: 'Berani menyampaikan dengan sopan dan tegas demi menjaga batas diri.' },
+          { score: 3, text: 'Bisa menolak pada orang dekat, meski masih ragu jika dengan orang baru.' },
+          { score: 2, text: 'Lebih sering memendam ketidaknyamanan agar tidak memicu konflik.' },
+          { score: 1, text: 'Selalu mengiyakan kemauan orang lain walau merugikan diri sendiri.' }
+        ]
+      },
+      {
+        id: 'q8',
+        cat: 'Keterbukaan & Dukungan',
+        text: '8. Jika sedang menghadapi masalah berat, apakah kamu punya tempat bercerita yang aman?',
+        options: [
+          { score: 4, text: 'Punya keluarga, sahabat, atau guru BK yang siap mendengarkan.' },
+          { score: 3, text: 'Ada 1–2 orang terdekat, tapi saya masih memilih-milih waktu bercerita.' },
+          { score: 2, text: 'Jarang bercerita karena takut dianggap lemah atau merepotkan.' },
+          { score: 1, text: 'Selalu memendam semuanya sendirian dan belum tahu harus cerita ke siapa.' }
+        ]
+      }
+    ];
+
+    const STORAGE_KEY = 'tb_kuis_refleksi';
+    const qContainer = document.getElementById('questionContainer');
+    const formSection = document.getElementById('quizFormSection');
+    const resultSection = document.getElementById('quizResultSection');
+    const form = document.getElementById('reflectionForm');
+    const progressText = document.getElementById('progressText');
+    const progressPercent = document.getElementById('progressPercent');
+    const progressFill = document.getElementById('progressFill');
+    const errorBanner = document.getElementById('errorBanner');
+    const userNameInput = document.getElementById('userName');
+
+    // Render 8 pertanyaan ke HTML
+    QUESTIONS.forEach((q, idx) => {
+      const item = document.createElement('div');
+      item.className = 'q-item';
+      item.dataset.qid = q.id;
+
+      const optsHtml = q.options.map((opt, oIdx) => `
+        <label class="opt-label">
+          <input type="radio" name="${q.id}" value="${opt.score}" data-label="${opt.text.replace(/"/g, '&quot;')}">
+          <span>${opt.text}</span>
+        </label>
+      `).join('');
+
+      item.innerHTML = `
+        <span class="q-cat">${q.cat}</span>
+        <div class="q-title">${q.text}</div>
+        <div class="options-grid">${optsHtml}</div>
+      `;
+      qContainer.appendChild(item);
+    });
+
+    function updateProgress() {
+      const answeredCount = QUESTIONS.filter(q => document.querySelector(`input[name="${q.id}"]:checked`)).length;
+      const pct = Math.round((answeredCount / QUESTIONS.length) * 100);
+      progressText.textContent = `Terjawab: ${answeredCount} dari ${QUESTIONS.length} pertanyaan`;
+      progressPercent.textContent = `${pct}%`;
+      progressFill.style.width = `${pct}%`;
+
+      QUESTIONS.forEach(q => {
+        const card = document.querySelector(`.q-item[data-qid="${q.id}"]`);
+        const isChecked = !!document.querySelector(`input[name="${q.id}"]:checked`);
+        card.classList.toggle('answered', isChecked);
+        if (isChecked) card.classList.remove('unanswered-alert');
+      });
+
+      if (answeredCount === QUESTIONS.length) {
+        errorBanner.hidden = true;
+      }
+    }
+
+    qContainer.addEventListener('change', updateProgress);
+
+    function evaluateProfile(totalScore, nama) {
+      const sapaan = nama ? `Halo ${nama}, kondisi` : 'Kondisi';
+      if (totalScore >= 27) {
+        return {
+          emoji: '',
+          category: 'Seimbang & Tangguh',
+          title: 'Resiliensi & Keseimbangan Dirimu Sangat Baik!',
+          desc: `${sapaan} emosional, pola belajar, dan batasan sosialmu berada pada fase yang sehat. Kamu mampu mengenali perasaan sendiri dan mencari solusi secara positif saat menghadapi tekanan.`,
+          advice: 'Pertahankan rutinitas positif yang sudah berjalan. Kamu juga bisa menjadi teman cerita yang suportif bagi sahabat di sekitarmu, serta mulai memperdalam perencanaan karier di menu Edukasi.'
+        };
+      } else if (totalScore >= 20) {
+        return {
+          emoji: '',
+          category: 'Cukup Stabil (Perlu Penyesuaian Kecil)',
+          title: 'Kamu Bertahan dengan Baik, Yuk Tata Ulang Energi!',
+          desc: `${sapaan} dirimu secara umum terkendali, namun ada beberapa area—seperti fokus belajar, rasa percaya diri, atau pengelolaan stres—yang mulai menguras energimu akhir-akhir ini.`,
+          advice: 'Coba terapkan teknik Pomodoro (25 menit fokus, 5 menit jeda) dan latihan pernapasan 4-7-8 di menu Edukasi. Jangan ragu berbagi cerita dengan orang terdekat agar beban terasa lebih ringan.'
+        };
+      } else {
+        return {
+          emoji: '',
+          category: 'Butuh Ruang Istirahat & Dukungan',
+          title: 'Terima Kasih Sudah Jujur pada Dirimu Sendiri',
+          desc: `${sapaan} hatimu sedang menanggung cukup banyak tekanan, kelelahan pikiran, atau kebingungan. Wajar banget merasa kewalahan—kamu tidak harus memikul semuanya sendirian.`,
+          advice: 'Berikan dirimu waktu istirahat tanpa rasa bersalah hari ini. Sangat disarankan untuk ngobrol santai dengan Guru BK atau melalui fitur Konsultasi TemanBicara agar kamu mendapat pendampingan yang aman dan rahasia.'
+        };
+      }
+    }
+
+    const RECOMMENDATIONS = {
+      q1: { icon: '', title: 'Kenali Tanda-Tanda Stres pada Diri Sendiri', tag: 'Kesehatan Mental', href: '../Materi/stress.html' },
+      q2: { icon: '', title: 'Teknik Pernapasan Sederhana untuk Meredakan Cemas', tag: 'Kesehatan Mental', href: '../Materi/teknik-pernapasan.html' },
+      q3: { icon: '', title: 'Tips Menghadapi Toxic Friendship', tag: 'Hubungan Sosial', href: '../Materi/toxic-friendship.html' },
+      q4: { icon: '', title: 'Membangun Rasa Percaya Diri Sedikit demi Sedikit', tag: 'Pengembangan Diri', href: '../Materi/percaya-diri.html' },
+      q5: { icon: '', title: 'Cara Mengatur Waktu Belajar dengan Efektif', tag: 'Belajar & Akademik', href: '../Materi/waktu-belajar.html' },
+      q6: { icon: '', title: 'Mengenal Potensi Diri untuk Merencanakan Karier', tag: 'Karier & Masa Depan', href: '../Materi/potensi-karier.html' },
+      q7: { icon: '', title: 'Apa yang Harus Dilakukan Saat Melihat Bullying?', tag: 'Pencegahan Bullying', href: '../Materi/bullying.html' },
+      q8: { icon: '', title: 'Ajukan Konsultasi dengan Guru BK', tag: 'Dukungan', href: '../konsultasi.html' }
+    };
+
+    function renderRecommendations(answers) {
+      const section = document.getElementById('recommendSection');
+      const list = document.getElementById('recommendList');
+      if (!section || !list || !Array.isArray(answers) || !answers.length) return;
+
+      const sorted = answers.slice().sort((a, b) => Number(a.score) - Number(b.score));
+      const lowScores = sorted.filter((item) => Number(item.score) <= 2);
+      const picked = (lowScores.length ? lowScores : sorted).slice(0, 3);
+
+      list.textContent = '';
+      picked.forEach((item, idx) => {
+        const rec = RECOMMENDATIONS[item.id];
+        if (!rec) return;
+        const card = document.createElement('a');
+        card.className = 'recommend-card';
+        card.href = rec.href;
+
+        const icon = document.createElement('span');
+        icon.className = 'recommend-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.textContent = rec.icon || String(idx + 1).padStart(2, '0');
+
+        const body = document.createElement('div');
+        const tag = document.createElement('small');
+        tag.textContent = rec.tag;
+        const title = document.createElement('strong');
+        title.textContent = rec.title;
+        body.appendChild(tag);
+        body.appendChild(title);
+
+        const arrow = document.createElement('span');
+        arrow.className = 'recommend-arrow';
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = '→';
+
+        card.appendChild(icon);
+        card.appendChild(body);
+        card.appendChild(arrow);
+        list.appendChild(card);
+      });
+
+      section.hidden = list.children.length === 0;
+    }
+
+    function renderResult(savedData) {
+      formSection.hidden = true;
+      resultSection.hidden = false;
+
+      document.getElementById('resEmoji').textContent = savedData.profile.emoji;
+      document.getElementById('resTitle').textContent = savedData.profile.title;
+      document.getElementById('resDesc').textContent = savedData.profile.desc;
+      document.getElementById('resAdvice').textContent = savedData.profile.advice;
+      document.getElementById('resMeta').textContent = `Kategori: ${savedData.profile.category} • Diisi pada ${savedData.tanggal}`;
+
+      renderRecommendations(savedData.answers);
+
+      const reviewList = document.getElementById('reviewList');
+      reviewList.textContent = '';
+      (savedData.answers || []).forEach((item) => {
+        const row = document.createElement('div');
+        row.className = 'review-item';
+
+        const qEl = document.createElement('div');
+        qEl.className = 'review-q';
+        qEl.textContent = item.question;
+
+        const aEl = document.createElement('div');
+        aEl.className = 'review-a';
+        aEl.textContent = ` ${item.answer}`;
+
+        row.appendChild(qEl);
+        row.appendChild(aEl);
+        reviewList.appendChild(row);
+      });
+
+      errorBanner.hidden = true;
+      resultSection.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Submit Form Kuis
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      let firstMissing = null;
+      let totalScore = 0;
+      const answers = [];
+
+      QUESTIONS.forEach(q => {
+        const selected = document.querySelector(`input[name="${q.id}"]:checked`);
+        const card = document.querySelector(`.q-item[data-qid="${q.id}"]`);
+        if (!selected) {
+          card.classList.add('unanswered-alert');
+          if (!firstMissing) firstMissing = card;
+        } else {
+          const val = Number(selected.value);
+          totalScore += val;
+          answers.push({
+            id: q.id,
+            score: val,
+            question: q.text,
+            answer: selected.dataset.label
+          });
+        }
+      });
+
+      if (firstMissing) {
+        errorBanner.hidden = false;
+        firstMissing.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      const nama = userNameInput.value.trim();
+      const now = new Date();
+      const tanggal = now.toLocaleDateString('id-ID', {
+        day: 'numeric', month: 'long', year: 'numeric',
+        hour: '2-digit', minute: '2-digit'
+      });
+
+      const payload = {
+        nama,
+        totalScore,
+        tanggal,
+        profile: evaluateProfile(totalScore, nama),
+        answers
+      };
+
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      } catch (err) {}
+
+      renderResult(payload);
+    });
+
+    // Tombol Isi Ulang Kuis (mengisi ulang dengan jawaban sebelumnya tetap tercentang)
+    document.getElementById('btnRetake').addEventListener('click', function() {
+      try {
+        const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        if (existing && Array.isArray(existing.answers)) {
+          userNameInput.value = existing.nama || '';
+          existing.answers.forEach(ans => {
+            const radio = document.querySelector(`input[name="${ans.id}"][value="${ans.score}"]`);
+            if (radio) radio.checked = true;
+          });
+          updateProgress();
+        }
+      } catch (err) {}
+
+      resultSection.hidden = true;
+      formSection.hidden = false;
+      userNameInput.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Tombol hapus data kuis (privasi)
+    const btnClearQuiz = document.getElementById('btnClearQuiz');
+    if (btnClearQuiz) {
+      btnClearQuiz.addEventListener('click', function() {
+        if (!window.confirm('Hapus data kuis yang tersimpan di perangkat ini? Tindakan ini tidak dapat dibatalkan.')) return;
+        try { localStorage.removeItem(STORAGE_KEY); } catch (err) {}
+        form.reset();
+        userNameInput.value = '';
+        resultSection.hidden = true;
+        formSection.hidden = false;
+        updateProgress();
+        userNameInput.focus({ preventScroll: true });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // Cek apakah dibuka dari Beranda untuk melihat riwayat jawaban (?mode=hasil)
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('mode') === 'hasil') {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        if (saved && saved.answers) {
+          renderResult(saved);
+        }
+      } catch (err) {}
+    }
+  })();
+  </script>
+  <script src="../Animasi.js"></script>
+</body>
+</html>

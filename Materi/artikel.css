@@ -1,0 +1,603 @@
+/* =========================================================
+   artikel.css – gaya semua halaman bacaan materi Edukasi BK
+   ========================================================= */
+
+/* Progress Bar Baca di Atas Layar */
+.read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: var(--accent, #2e5a4c);
+  z-index: 9999;
+  transition: width 0.1s ease-out;
+}
+
+.article-page {
+  padding: 1.5rem 0 3rem;
+}
+
+.article-wrap {
+  max-width: 1040px;
+  margin-inline: auto;
+}
+
+/* Baris atas: tombol kembali + breadcrumb */
+.article-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .8rem;
+  margin-bottom: 1.2rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--navy);
+  background: var(--white);
+  padding: .45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line, #e4dfd5);
+  transition: background .15s;
+}
+.back-link:hover { background: var(--blue-soft); }
+
+.breadcrumb {
+  display: inline-flex;
+  gap: .45rem;
+  align-items: center;
+  font-size: .85rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--navy); font-weight: 600; }
+
+/* Kartu utama bacaan */
+.reader-card {
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--line, #e4dfd5);
+  border-radius: 16px;
+  padding: clamp(1.4rem, 4vw, 2.8rem);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Tag & Banner Warna Kategori */
+.tag {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 600;
+  padding: .22rem .68rem;
+  border-radius: 6px;
+  margin-bottom: .8rem;
+}
+.tag-blue   { background: #e7f0ec; color: #264c40; }
+.tag-pink   { background: #f4eae6; color: #8c4534; }
+.tag-green  { background: #e9f0e6; color: #2f5837; }
+.tag-orange { background: #f4efe2; color: #7c5823; }
+
+.reader-header h1 {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: clamp(1.85rem, 4.2vw, 2.7rem);
+  line-height: 1.15;
+  color: var(--ink, #1b1f1d);
+  font-weight: 500;
+}
+
+.reader-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.2rem;
+  font-size: .85rem;
+  color: var(--muted);
+  margin-top: .8rem;
+}
+
+/* Banner Ilustrasi Simpel */
+.reader-cover {
+  margin-top: 1.4rem;
+  border-radius: 18px;
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+.t-blue  { background: #e8f0ec; border: 1px solid #d4e2dc; }
+.t-peach { background: #f3ede2; border: 1px solid #e4dbcb; }
+.t-green { background: #ebf0e8; border: 1px solid #d8e2d4; }
+.t-sage  { background: #eff1ec; border: 1px solid #dde1d8; }
+
+.cover-emoji { font-size: 3.4rem; line-height: 1; flex-shrink: 0; }
+.cover-icon {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(46, 90, 76, 0.16);
+  color: var(--accent, #2e5a4c);
+  display: grid;
+  place-items: center;
+}
+.cover-icon svg { width: 28px; height: 28px; }
+.reader-cover p {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--navy);
+  font-size: .95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Kotak Intisari (Poin Utama) */
+.tldr-box {
+  background: var(--bg, #f7f5f0);
+  border: 1px solid var(--line, #e4dfd5);
+  border-left: 3px solid var(--accent, #2e5a4c);
+  border-radius: 10px;
+  padding: 1.15rem 1.35rem;
+  margin: 1.6rem 0;
+}
+.tldr-box strong {
+  display: block;
+  color: var(--navy);
+  margin-bottom: .5rem;
+  font-size: .95rem;
+}
+.tldr-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--text);
+  font-size: .92rem;
+  line-height: 1.6;
+}
+
+/* Tipografi Isi Bacaan */
+.reader-body {
+  color: var(--text);
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+.reader-body .lead {
+  font-size: 1.08rem;
+  color: var(--navy);
+  font-weight: 500;
+}
+.reader-body h2 {
+  font-size: 1.3rem;
+  color: var(--navy);
+  font-weight: 800;
+  margin: 1.9rem 0 .7rem;
+}
+.reader-body p { margin-bottom: 1rem; }
+
+/* Kotak Refleksi / Kutipan */
+.callout-quote {
+  display: flex;
+  gap: .9rem;
+  align-items: flex-start;
+  background: #fff9eb;
+  border: 1px solid #fae3b4;
+  border-radius: 16px;
+  padding: 1.1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+.quote-icon { font-size: 1.6rem; line-height: 1.2; }
+.callout-quote strong { color: #8a5600; display: block; margin-bottom: .2rem; }
+.callout-quote p { margin: 0; font-size: .95rem; color: #5c4318; }
+
+/* Daftar Poin Bernomor Bulat */
+.sign-list {
+  display: grid;
+  gap: .9rem;
+  margin: 1rem 0 1.5rem;
+}
+.sign-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: #faf9f6;
+  border: 1px solid var(--line, #e4dfd5);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  transition: border-color .18s ease, background .18s ease;
+}
+.sign-item:hover {
+  background: var(--surface, #ffffff);
+  border-color: var(--line-strong, #cfc8ba);
+}
+.sign-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--accent, #2e5a4c);
+  color: var(--white);
+  font-weight: 700;
+  font-size: .86rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: .15rem;
+}
+.sign-item h3 {
+  font-size: 1rem;
+  color: var(--navy);
+  margin-bottom: .25rem;
+}
+.sign-item p {
+  margin: 0;
+  font-size: .92rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* Fitur Interaktif Ceklis Refleksi */
+.quiz-box {
+  background: var(--bg, #f7f5f0);
+  border: 1px solid var(--line, #e4dfd5);
+  border-radius: 14px;
+  padding: 1.35rem 1.45rem;
+  margin: 1.8rem 0;
+}
+.quiz-box strong.quiz-title {
+  display: block;
+  color: var(--ink, #1f2421);
+  font-size: 1rem;
+  margin-bottom: .3rem;
+}
+.quiz-sub {
+  font-size: .88rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: .7rem;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--line, #e4dfd5);
+  border-radius: 10px;
+  padding: .75rem .95rem;
+  margin-bottom: .55rem;
+  cursor: pointer;
+  font-size: .92rem;
+  transition: background .16s ease, border-color .16s ease;
+}
+.check-item:hover {
+  border-color: var(--line-strong, #cfc8ba);
+  background: #faf9f6;
+}
+.check-item:has(input:checked) {
+  background: var(--accent-soft, #e7f0ec);
+  border-color: var(--accent, #2e5a4c);
+  color: var(--ink, #1f2421);
+  font-weight: 600;
+}
+.check-item input[type="checkbox"] {
+  margin-top: .22rem;
+  accent-color: var(--accent, #2e5a4c);
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+.quiz-result {
+  margin-top: .9rem;
+  padding: .85rem 1rem;
+  border-radius: 12px;
+  font-size: .9rem;
+  font-weight: 600;
+  background: var(--white);
+  border-left: 4px solid var(--accent, #2e5a4c);
+  color: var(--navy);
+}
+
+/* Checklist Langkah Praktis */
+.check-list {
+  padding-left: 1.2rem;
+  margin-bottom: 1.6rem;
+}
+.check-list li { margin-bottom: .55rem; }
+
+/* Kotak CTA Konsultasi BK */
+.cta-bk {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #e9eefc 0%, #dce6fb 100%);
+  border-radius: 18px;
+  padding: 1.3rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.cta-text strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.05rem;
+  margin-bottom: .2rem;
+}
+.cta-text p {
+  margin: 0;
+  font-size: .9rem;
+  color: var(--text);
+}
+
+/* Navigasi Bawah Artikel */
+.article-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.3rem;
+}
+.nav-card {
+  background: var(--white);
+  border: 1px solid #e3e8f7;
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+  box-shadow: var(--shadow);
+  transition: transform .15s, background .15s;
+}
+.nav-card:hover {
+  background: var(--blue-soft);
+  transform: translateY(-2px);
+}
+.nav-card.next { text-align: right; }
+.nav-card small {
+  display: block;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: .25rem;
+}
+.nav-card strong {
+  color: var(--navy);
+  font-size: .95rem;
+}
+
+/* Responsif HP */
+@media (max-width: 640px) {
+  .reader-cover {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.2rem;
+  }
+  .article-nav { grid-template-columns: 1fr; }
+  .nav-card.next { text-align: left; }
+}
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+  .article-page { padding: 2rem 0 4rem; }
+  .reader-card { padding: 2.5rem 3.5rem; }
+  .reader-body { font-size: 1.08rem; line-height: 1.85; }
+  .reader-body h2 { font-size: 1.45rem; margin-top: 2.2rem; }
+  .sign-list { grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+  .sign-item { flex-direction: column; padding: 1.25rem; }
+}
+
+/* ===== FITUR PREMIUM HALAMAN BACAAN MATERI ===== */
+
+/* Toolbar Ukuran Huruf & Mode Nyaman Mata */
+.reader-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  background: #f4f7ff;
+  border: 1px solid #dfe6fa;
+  border-radius: 16px;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.font-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.tool-btn {
+  background: var(--white);
+  color: var(--navy);
+  border: 1px solid #cfdcf8;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+.tool-btn:hover { transform: translateY(-1px); }
+.tool-btn.active {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+}
+
+/* Mode Baca Sepia / Kertas Hangat */
+.reader-card.sepia-mode {
+  background: #fbf6ec;
+  border-color: #eadcc4;
+}
+.reader-card.sepia-mode .reader-body,
+.reader-card.sepia-mode .tldr-box ul {
+  color: #3d3326;
+}
+.reader-card.sepia-mode .tldr-box,
+.reader-card.sepia-mode .sign-item,
+.reader-card.sepia-mode .reader-toolbar {
+  background: #f4ecdc;
+  border-color: #e3d3b8;
+}
+
+/* Widget Latihan Napas 4-7-8 Interaktif */
+.breath-widget {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  background: linear-gradient(135deg, #eef6ff 0%, #f3f0ff 100%);
+  border: 1px solid #d5e2fc;
+  border-radius: 20px;
+  padding: 1.3rem 1.5rem;
+  margin: 1.8rem 0;
+}
+.breath-info { flex: 1 1 240px; }
+.breath-info strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.02rem;
+  margin-bottom: 0.3rem;
+}
+.breath-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.breath-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin-inline: auto;
+}
+.breath-circle {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #6d93ff 0%, #1e2a78 100%);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(59, 91, 219, 0.25);
+  transition: transform 4s ease-in-out, background 1s ease;
+}
+.breath-circle.inhale {
+  transform: scale(1.25);
+  background: radial-gradient(circle, #5cc8ff 0%, #2547b8 100%);
+}
+.breath-circle.hold {
+  transform: scale(1.25);
+  background: radial-gradient(circle, #8a7dff 0%, #3b2d8f 100%);
+}
+.breath-circle.exhale {
+  transform: scale(0.92);
+  transition: transform 8s ease-in-out, background 1s ease;
+  background: radial-gradient(circle, #5fd3a6 0%, #1d6b52 100%);
+}
+.breath-stage .btn { margin-top: 0; }
+
+/* ===== MODE CETAK / SIMPAN SEBAGAI PDF ===== */
+@media print {
+  body { background: #ffffff; }
+  .navbar, .footer, .read-progress, .back-to-top,
+  .reader-toolbar, .share-pill, .breath-widget, .cta-bk,
+  .article-nav, .breadcrumb { display: none !important; }
+
+  .article-page { padding: 0; }
+  .article-wrap { width: 100%; max-width: none; }
+  .reader-card {
+    box-shadow: none;
+    border: 0;
+    padding: 0;
+  }
+  .reader-body { font-size: 11pt; }
+  a { text-decoration: none; }
+}
+
+/* ===== PANDUAN NAPAS ANIMASI (BOX BREATHING 4-4-4-4) ===== */
+.breath-widget {
+  margin: 1.5rem 0 1.8rem;
+  padding: 1.45rem 1.5rem;
+  border-radius: 18px;
+  background: #f7f5f0;
+  border: 1px solid #d4e2dc;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.breath-visual {
+  flex: 0 0 168px;
+  width: 168px;
+  height: 168px;
+  margin: 0 auto;
+}
+.breath-visual svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.breath-copy {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.breath-copy .breath-eyebrow {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #2e5a4c;
+  margin-bottom: .3rem;
+}
+.breath-copy h3 {
+  margin: 0 0 .4rem;
+  font-size: 1.15rem;
+  color: var(--navy, #1b1f1d);
+}
+.breath-copy p {
+  margin: 0 0 .85rem;
+  font-size: .9rem;
+  line-height: 1.6;
+  color: var(--muted, #5c635e);
+}
+.breath-status-row {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+.breath-phase-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .38rem .85rem;
+  border-radius: 999px;
+  background: #e7f0ec;
+  color: #2e5a4c;
+  font-weight: 700;
+  font-size: .85rem;
+}
+.breath-toggle-btn {
+  border: 1px solid #2e5a4c;
+  background: #ffffff;
+  color: #2e5a4c;
+  border-radius: 999px;
+  padding: .36rem .9rem;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease;
+}
+.breath-toggle-btn:hover {
+  background: #2e5a4c;
+  color: #ffffff;
+}
+.breath-widget.is-paused svg * {
+  animation-play-state: paused !important;
+}
